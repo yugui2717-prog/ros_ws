@@ -1,0 +1,99 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: MID360 occupancy grid
+      Enabled: true
+      Alpha: 1
+      Draw Behind: true
+      Color Scheme: map
+      Topic:
+        Value: /map
+        Depth: 1
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        History Policy: Keep Last
+      Value: true
+    - Class: rviz_default_plugins/RobotModel
+      Name: Sentry
+      Description Source: Topic
+      Description Topic:
+        Value: /robot_description
+        Depth: 1
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+        History Policy: Keep Last
+      Enabled: true
+      Visual Enabled: true
+      Collision Enabled: false
+      Value: true
+    - Class: rviz_default_plugins/Axes
+      Name: MID360 IMU (sensor axes)
+      Enabled: true
+      Reference Frame: aft_mapped
+      Length: 0.15
+      Radius: 0.012
+      Value: true
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Registered 3D points
+      Enabled: false
+      Alpha: 0.65
+      Axis: Z
+      Color Transformer: AxisColor
+      Position Transformer: XYZ
+      Decay Time: 0.2
+      Size (Pixels): 2
+      Style: Points
+      Topic:
+        Value: /cloud_registered
+        Depth: 5
+        Reliability Policy: Best Effort
+        Durability Policy: Volatile
+        History Policy: Keep Last
+      Value: false
+  Enabled: true
+  Global Options:
+    Background Color: 42; 46; 51
+    Fixed Frame: map
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Measure
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Target Frame: map
+      Scale: 60
+      X: 0
+      Y: 0
+      Angle: 0
+    Saved:
+      - Class: rviz_default_plugins/Orbit
+        Name: Chassis side view
+        Target Frame: base_footprint
+        Distance: 1.85
+        Focal Point:
+          X: 0
+          Y: 0
+          Z: 0.21
+        Pitch: 0.25
+        Yaw: 1.57079633
+      - Class: rviz_default_plugins/TopDownOrtho
+        Name: Mapping overview
+        Target Frame: map
+        Scale: 60
+        X: 0
+        Y: 0
+        Angle: 0
+Window Geometry:
+  Width: 1280
+  Height: 840

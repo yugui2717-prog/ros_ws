@@ -1,0 +1,554 @@
+﻿哨兵机器人 URDF 可视化 Demo
+新电脑配置与运行说明
+============================================================
+
+适用环境：Ubuntu 22.04 + ROS 2 Humble
+说明：本包用于 RViz 模型查看、关节滑块调试，以及基础 Gazebo Fortress 场地测试；
+不是机器人硬件驱动，也还不是完整的导航/裁判系统仿真。
+压缩包：sentry_swurdf_description_complete_20261208.zip
+
+
+一、先确认新电脑已经安装 ROS 2 Humble
+------------------------------------------------------------
+打开终端，执行：
+
+    source /opt/ros/humble/setup.bash
+    echo $ROS_DISTRO
+
+应输出：
+
+    humble
+
+如果提示找不到 /opt/ros/humble/setup.bash，说明还没有安装 ROS 2 Humble。
+请先安装 “ROS 2 Humble Desktop”，再继续下面的步骤。
+
+
+二、把压缩包解压到 ROS 工作空间的 src 目录
+------------------------------------------------------------
+假设压缩包已经放在 ~/Downloads（如果在“下载”目录或其他位置，请自行替换路径）。
+依次执行：
+
+    mkdir -p ~/urdf_ws/src
+    cd ~/Downloads
+    unzip sentry_swurdf_description_complete_20261208.zip -d ~/urdf_ws/src
+
+如果提示没有 unzip，先执行：
+
+    sudo apt update
+    sudo apt install -y unzip
+
+解压后必须能直接看到这个文件：
+
+    ~/urdf_ws/src/sentry_swurdf_description/package.xml
+
+可以用下面的命令检查：
+
+    ls ~/urdf_ws/src/sentry_swurdf_description/package.xml
+
+注意：不要形成下面这种双层目录：
+
+    ~/urdf_ws/src/sentry_swurdf_description/sentry_swurdf_description/package.xml
+
+如果你复制的是已经解压的文件夹，则把它放到：
+
+    ~/urdf_ws/src/sentry_swurdf_description
+
+
+三、安装编译工具和 ROS 依赖
+------------------------------------------------------------
+执行：
+
+    source /opt/ros/humble/setup.bash
+    sudo apt update
+    sudo apt install -y python3-colcon-common-extensions python3-rosdep
+    cd ~/urdf_ws
+
+第一次使用 rosdep 时执行（已经初始化过可跳过）：
+
+    sudo rosdep init
+    rosdep update
+
+然后安装本包声明的依赖：
+
+    rosdep install --from-paths src --ignore-src -r -y
+
+如果 rosdep update 因网络问题失败，可以先跳过 rosdep，改用下面的 apt 命令：
+
+    sudo apt install -y \
+      ros-humble-robot-state-publisher \
+      ros-humble-rviz2 \
+      ros-humble-joint-state-publisher \
+      ros-humble-joint-state-publisher-gui \
+      ros-humble-ament-index-python \
+      ros-humble-launch \
+      ros-humble-launch-ros \
+      ros-humble-ros2launch \
+      ros-humble-rclpy \
+      ros-humble-sensor-msgs \
+      ros-humble-std-msgs \
+      ros-humble-geometry-msgs \
+      ros-humble-rosgraph-msgs \
+      ros-humble-ros-gz-sim \
+      ros-humble-ros-gz-bridge \
+      python3-numpy python3-scipy
+
+
+四、编译工作空间
+------------------------------------------------------------
+执行：
+
+    cd ~/urdf_ws
+    source /opt/ros/humble/setup.bash
+    colcon build --packages-select sentry_swurdf_description --symlink-install
+
+看到 “Summary: 1 package finished” 表示编译成功。
+
+编译后检查包是否能被找到：
+
+    source ~/urdf_ws/install/setup.bash
+    ros2 pkg prefix sentry_swurdf_description
+
+正常应输出类似：
+
+    /home/你的用户名/urdf_ws/install/sentry_swurdf_description
+
+如果使用本机 miniPC 的仿真工作空间，则把 ~/urdf_ws 换成：
+
+    /home/yugui/miniPC/sim_ws
+
+
+五、启动带滑块的可动模型
+------------------------------------------------------------
+每次打开一个新终端，都要先执行下面两行：
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+
+然后启动：
+
+    ros2 launch sentry_swurdf_description move_demo.launch.py
+
+启动后会出现：
+1. joint_state_publisher_gui 关节滑块窗口；
+2. RViz 模型窗口。
+
+RViz 的 Fixed Frame 已配置为 world。
+停止程序：在启动它的终端按 Ctrl+C。
+
+如果只想关闭 RViz、保留滑块窗口：
+
+    ros2 launch sentry_swurdf_description move_demo.launch.py rviz:=false
+
+如果只做无界面的关节话题测试：
+
+    ros2 launch sentry_swurdf_description move_demo.launch.py gui:=false rviz:=false
+
+
+六、各个滑块的作用
+------------------------------------------------------------
+GM6020_1：
+    控制云台 yaw 旋转。
+
+GM6020_2：
+    控制云台俯仰四连杆；滑块建议保持在 -0.5～0.5 rad。
+
+M3508_1、M3508_2、M3508_3、M3508_4：
+    分别控制四个底盘车轮，电机和对应车轮一起转动。
+
+M350800_1、M350800_2：
+    分别控制上部两个轮体；两个电机会随俯仰支架运动。
+
+M2006：
+    只控制供弹壳体内部的拨弹转子，外壳不转。
+
+M4310_1：
+    通过 1:1 带轮关系带动整个 feed 旋转；主动带轮和 feed 侧从动轮随动。
+
+base_to_sensors_joint：
+    固定，不应该旋转，因此没有控制滑块。
+
+base_to_gimbal_joint、base_to_feed_joint 等从动关节：
+    由 mimic 或四连杆节点计算，GUI 中不单独显示滑块。
+
+
+七、查看原始静态模型（不需要运动时）
+------------------------------------------------------------
+先 source 工作空间，再执行：
+
+    ros2 launch sentry_swurdf_description display.launch.py
+
+注意：display.launch.py 打开的是原始 sentry.urdf，没有关节滑块。
+要看可动效果，请使用 move_demo.launch.py。
+
+
+八、导入 Gazebo / miniPC 场地
+------------------------------------------------------------
+本包的 Gazebo 入口适用于 Ubuntu 22.04 + ROS 2 Humble + Gazebo Fortress
+（Ignition Gazebo 6）。如果要打开 RMUL/RMUC 场地，工作空间里还必须有
+miniPC 原来的 rmu_gazebo_simulator、rmoss_gz_resources 等场地包。
+
+1. 在这台 miniPC 上直接运行
+
+完整源码已经放在：
+
+    /home/yugui/miniPC/sim_ws/src/sentry_swurdf_description
+
+先编译一次（已经编译过且没有改文件时可跳过）：
+
+    source /opt/ros/humble/setup.bash
+    cd /home/yugui/miniPC/sim_ws
+    colcon build --packages-select sentry_swurdf_description --symlink-install
+
+然后启动 RMUL 2025 场地和哨兵：
+
+    source /opt/ros/humble/setup.bash
+    source /home/yugui/miniPC/sim_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description rmul_2025_sentry.launch.py
+
+默认出生点：
+
+    x=-4.3, y=3.5, z=0.277, yaw=0
+
+这个位置是平地。原来的 x=-4.8, y=3.5 会压到约 2 mm 高的 supply 区域边缘，
+使车体轻微倾斜，部分轮子看起来像悬空。
+
+其中 0.277 m = RMU 2025 场地地面约 0.2 m + 轮底到根节点约 0.077 m。
+如果使用 z=0 的平地，应把 z 设为 0.077；empty_gazebo_sentry 入口已自动
+使用 0.077。
+
+图形界面的初始相机会自动移动到出生点上方。如果想沿用 rmu 原来的相机，
+启动时加 camera_follow_spawn:=false。
+
+可换场地或修改出生点：
+
+    ros2 launch sentry_swurdf_description rmul_2025_sentry.launch.py \
+      world:=rmuc_2025 x:=-4.8 y:=3.5 z:=0.277 yaw:=0.0
+
+RMUL 2027 场地（与 2025 启动入口相互独立）：
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description rmul2027_sentry.launch.py
+
+2027 资源包名为 foray_rmul_2027_field，坐标原点在西南内场角 (0,0)，
+内场尺寸 12 x 8 m，普通地面约 z=0。默认出生点：
+
+    x=1.25, y=6.75, z=0.080, yaw=0
+
+其中 0.080 m = 补给区表面约 0.003 m + 轮底到根节点约 0.077 m；
+如果在普通平地出生，使用 z=0.077。PGM、PCD 和 manifest 位于
+foray_rmul_2027_field/maps/rmul_2027/。miniPC 的 Point-LIO、loam、small_gicp、
+地形分析和 Nav2 已接入本仿真，并保留原话题和 frame。
+
+启动完整 miniPC 导航前，source 顺序必须是：ROS 2、miniPC 导航工作区、
+仿真工作区（最后）。本机当前验证环境为：
+
+    source /opt/ros/humble/setup.bash
+    source /home/yugui/miniPC/my_first_nav/install/setup.bash
+    source /home/yugui/urdf_ws/install/setup.bash
+
+实际 miniPC 上请把第二行换成其 pb2025 导航工作区，最后一行换成实际仿真
+工作区。不要让旧的 miniPC/sim_ws 同名包覆盖最后 source 的仿真包。
+
+一条命令启动 Gazebo + 导航：
+
+    # SLAM 建图
+    ros2 launch sentry_swurdf_description rmul2027_minipc_nav.launch.py \
+      slam:=true gui:=false rviz:=false
+
+    # 已有地图/PCD 的先验定位
+    ros2 launch sentry_swurdf_description rmul2027_minipc_nav.launch.py \
+      slam:=false gui:=false rviz:=false
+
+gui:=false rviz:=false 表示不打开任何窗口；要看 Gazebo 和 RViz，就改成
+gui:=true rviz:=true。同一条集成 launch 只能启动一次，不要在另一个终端重复
+执行。重复启动会出现两套 /clock、同名节点和 TF 发布者，从而导致 TF_OLD_DATA、
+Point-LIO imu/lidar loop back、定位跳变等错误。
+
+如果 Gazebo 已在运行，只追加导航：
+
+    ros2 launch sentry_swurdf_description rmul2027_minipc_nav.launch.py \
+      start_simulation:=false slam:=false rviz:=false
+
+集成入口会自动关闭 goal_pose_follower，并设置 odom_tf_broadcast:=false。
+odom -> base_footprint 由 sensor_scan_generation 发布，不能再让 Gazebo 同时
+发布一份。map -> odom 在 SLAM 模式由 slam_toolbox 发布，在先验定位模式由
+small_gicp 发布。front_mid360 位于大 yaw 运动链上，会随真实云台转动。
+
+先验定位的默认 init_pose 只适用于上述默认出生点。换位置后，用 RViz 的
+2D Pose Estimate 发布当前位姿即可；仿真已把该初值按 map -> base_footprint
+解释，z 用 0，不要再手工加云台高度。仿真点云经 Point-LIO 下采样后较稀疏，small_gicp 可能间歇提示
+“GICP did not converge”；若 map 位姿稳定，可结合实际重合度继续观察。若持续
+不收敛并伴随 map 位姿明显漂移或跳变，先给准确初值，并检查 PCD 与当前场地
+是否一致。
+
+如果 Gazebo 的 3D View / 3D Scene 一片空白，或者 /livox/lidar 几乎全是 inf，
+不需要更换 URDF；本机 VMware 下 GUI 和雷达传感器都必须用 Ogre1。世界文件中
+Sensors 插件的 render_engine 已设为 ogre；不要改回 ogre2，否则 Point-LIO 可能
+收不到有效点云。2027 入口默认使用 Ogre1 和随包 GUI 配置，相机自动对准出生点。
+render_engine:=ogre2 只切换 GUI，不会改变雷达传感器引擎；想用固定总览相机则加
+camera_follow_spawn:=false。
+
+2027 专用 RViz（模型、TF、/livox/lidar，Fixed Frame=odom）：
+
+    ros2 launch sentry_swurdf_description rmul2027_sentry.launch.py rviz:=true
+
+如果 Gazebo 已经启动，只追加 RViz：
+
+    ros2 launch sentry_swurdf_description rviz_gazebo.launch.py
+
+它直接使用 Gazebo 的 /joint_states，不要同时再开 move_demo。当前没有启动
+SLAM/Nav2，所以不会自动发布 /map；但默认的 goal_pose_follower 会让 RViz 的
+2D Goal Pose 直接控制底盘。
+
+使用方法：选择 RViz 顶部的 2D Goal Pose，在空旷地面点击目标，拖动箭头设置
+到点后的车头朝向。车辆会先转向、前进，再转到最终朝向并停车。默认 XY/朝向
+容差约为 0.12 m / 0.12 rad，最大线速度 0.30 m/s。
+
+取消目标和查看状态：
+
+    ros2 topic pub --once /sentry/goal_follower/cancel std_msgs/msg/Bool "{data: true}"
+    ros2 topic echo /sentry/goal_follower/status
+
+注意：这不是 Nav2，不会绕障或规划路径。点到平台、障碍内或被卡住时，车辆会
+在约 3 个仿真秒后自动停止；请重新选择空旷目标。自动运动时不要同时用键盘
+发布 /cmd_vel。以后接入 Nav2 时用 goal_follower:=false 关闭该节点，例如：
+
+    ros2 launch sentry_swurdf_description rviz_gazebo.launch.py goal_follower:=false
+
+只运行服务器、不打开 Gazebo 图形界面：
+
+    ros2 launch sentry_swurdf_description rmul_2025_sentry.launch.py gui:=false
+
+
+2. 不依赖 RMU 场地包的空场地
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description empty_gazebo_sentry.launch.py
+
+
+3. Gazebo 里的控制入口
+
+模型名固定为 sentry。启动后可在 ROS 2 终端查看：
+
+    ros2 topic list
+    ros2 topic echo /joint_states
+    ros2 topic hz /livox/lidar
+    ros2 topic hz /livox/imu
+    ros2 topic hz /odom
+
+仿真传感器和里程计：
+
+    /livox/lidar   PointCloud2，frame_id=front_mid360，配置 10 Hz、32 线
+    /livox/imu     Imu，配置 200 Hz
+    /odom          平面 Odometry，约 50 Hz，child_frame_id=base_footprint
+
+TF 链：
+
+    odom -> base_footprint -> base_link -> sentry_base_link
+    sentry_sensors_link -> front_mid360
+
+base_footprint -> base_link 的固定高度是 0.077 m。所有 ROS 仿真节点使用
+use_sim_time:=true。可用下面的命令检查：
+
+    ros2 run tf2_ros tf2_echo odom base_link
+    ros2 run tf2_ros tf2_echo base_link front_mid360
+
+雷达实际帧率受 VMware 图形/光线渲染性能影响；如果 GUI 下不到 10 Hz，
+可先用 gui:=false 对比，或降低 tools/export_gazebo_urdf.py 中的水平采样数。
+
+底盘速度控制使用 /cmd_vel，例如：
+
+    source /opt/ros/humble/setup.bash
+    source /home/yugui/miniPC/sim_ws/install/setup.bash
+
+    ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist \
+      "{linear: {x: 0.2, y: 0.0}, angular: {z: 0.0}}"
+
+停止：
+
+    ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist "{}"
+
+上装位置命令格式：
+
+    /sentry/joint/<joint_name>/cmd_pos
+
+例如让云台 yaw 转到 0.2 rad：
+
+    ros2 topic pub --once \
+      /sentry/joint/base_to_gimbal_joint/cmd_pos \
+      std_msgs/msg/Float64 "{data: 0.2}"
+
+让 feed 转到 0.1 rad：
+
+    ros2 topic pub --once \
+      /sentry/joint/base_to_feed_joint/cmd_pos \
+      std_msgs/msg/Float64 "{data: 0.1}"
+
+其他可控制的 joint_name 包括：
+
+    sentry_gimbal_to_pitch_joint
+    sentry_motor_GM6020_1_frame_joint
+    sentry_motor_GM6020_2_frame_joint
+    sentry_motor_M4310_1_frame_joint
+    sentry_motor_M2006_1_frame_joint
+    sentry_motor_M350800_1_frame_joint
+    sentry_motor_M350800_2_frame_joint
+
+俯仰四杆已经由 gazebo_pitch_controller.py 统一解算。下面四个话题都可以
+作为输入，向任意一个发目标都会带动另外三个协调运动：
+
+    /sentry/joint/sentry_gimbal_to_pitch_joint/cmd_pos
+    /sentry/joint/sentry_motor_GM6020_2_frame_joint/cmd_pos
+    /sentry/joint/sentry_gimbal_to_crank_joint/cmd_pos
+    /sentry/joint/sentry_crank_to_coupler_joint/cmd_pos
+
+例如让俯仰摇臂到 0.2 rad：
+
+    ros2 topic pub --once \
+      /sentry/joint/sentry_gimbal_to_pitch_joint/cmd_pos \
+      std_msgs/msg/Float64 "{data: 0.2}"
+
+不要同时让多个上游节点向这四个话题发相互冲突的目标；最后一条命令会成为
+新的四杆目标。当前版本关闭了俯仰子装配的重力，并使用零积分/较低增益的
+位置控制器，以消除小惯量连杆的高频抖动。外部误差修正参数
+position_feedback_gain 默认为 0，一般不需要打开。
+M4310/feed、GM6020_1/yaw 的 mimic 尚未联动，仍需分别发送目标。
+
+如果只是向已经运行的 Gazebo /world/default 中追加模型：
+
+    ros2 launch sentry_swurdf_description spawn_sentry.launch.py \
+      x:=-4.3 y:=3.5 z:=0.277 yaw:=0 bridge_clock:=false
+
+已有其他节点桥接 /clock 时使用 bridge_clock:=false。不要重复生成同名
+sentry，也不要同时启动会发布同名 /cmd_vel 或 /joint_states 的其他机器人
+launch；当前接口按单个哨兵模型设计。
+
+
+4. 当前 Gazebo 仿真的限制
+
+[重要] 当前版本适合查看模型、进入场地、做基础移动/关节和雷达测试，
+也已经能在本机 Ubuntu 仿真中运行 miniPC 的 Point-LIO、loam、small_gicp、
+地形分析和 Nav2。它还没有相机、rmoss_gz_base、裁判系统和实体 miniPC 驱动；
+仿真验证通过不等于已经部署到真实 miniPC。
+
+/cmd_vel 使用 VelocityControl 直接控制底盘运动，属于运动学优先方案，
+不是真实麦轮动力学。四个底盘轮有阻尼，但不会按真实传动比随车速转动。
+Gazebo /odom 来自模型真值，只用于检查；Nav2 模式下 odom -> base_footprint
+由 sensor_scan_generation 发布。front_mid360 随大 yaw 转动，gimbal_yaw 和
+gimbal_yaw_fake 按 pb2025 原接口保留，不要为了仿真随意统一改 frame 名。
+
+Gazebo 使用的文件是：
+
+    urdf/sentry_gazebo.urdf
+    urdf/sentry_gazebo.sdf
+
+它们由 tools/export_gazebo_urdf.py 生成。普通运行不需要重新生成。
+
+
+九、检查文件是否完整
+------------------------------------------------------------
+在源码包目录执行：
+
+    python3 ~/urdf_ws/src/sentry_swurdf_description/tools/validate_package.py
+
+最后看到类似下面的内容即表示通过：
+
+    PASS: local meshes present; RViz mimic/fixed joints OK; Gazebo URDF/SDF, collisions and plugins OK
+
+也可以查看关节状态：
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+    ros2 topic echo /joint_states
+
+
+十、常见问题
+------------------------------------------------------------
+1. 报错 “Package 'sentry_swurdf_description' not found”
+
+通常是没有 source，或者还没有编译。执行：
+
+    cd ~/urdf_ws
+    source /opt/ros/humble/setup.bash
+    colcon build --packages-select sentry_swurdf_description --symlink-install
+    source install/setup.bash
+
+
+2. 换了新终端后又找不到包
+
+每个新终端都要执行：
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+
+
+3. RViz 里模型不显示、发白或提示找不到 mesh
+
+检查是否复制了整个 sentry_swurdf_description 文件夹，尤其是 meshes 目录。
+不要只复制 launch 或 urdf 文件。然后重新执行第四步编译和 source。
+
+
+4. 提示 colcon: command not found
+
+执行：
+
+    sudo apt update
+    sudo apt install -y python3-colcon-common-extensions
+
+
+5. 提示 ROS_DISTRO 不是 humble
+
+请确认使用的是 Ubuntu 22.04 + ROS 2 Humble，并执行：
+
+    source /opt/ros/humble/setup.bash
+
+如果电脑同时安装多个 ROS 版本，要避免 source 到其他版本。
+
+
+6. 修改了包内文件后如何重新生效
+
+在工作空间根目录重新编译并 source：
+
+    cd ~/urdf_ws
+    colcon build --packages-select sentry_swurdf_description --symlink-install
+    source install/setup.bash
+
+然后关闭旧的 launch，重新运行 move_demo.launch.py。
+
+
+十一、可选：从原始 URDF 重建可动版本（一般不用执行）
+------------------------------------------------------------
+正常运行 demo 不需要重建，也不要随意执行下面的命令。
+只有需要重新生成 sentry_movable.urdf 时才使用：
+
+    cd ~/urdf_ws/src/sentry_swurdf_description
+    python3 tools/rebuild_movable.py --overwrite
+
+该命令会重置可动 URDF 和生成的 JSON 报告，并先把旧文件备份到系统临时目录。
+原始 sentry.urdf 和 meshes 不会被修改。
+
+============================================================
+每次打开新终端，先 source 对应工作空间：
+
+RViz 可动模型（普通 ~/urdf_ws）：
+
+    source /opt/ros/humble/setup.bash
+    source ~/urdf_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description move_demo.launch.py
+
+miniPC RMUL 2027 + 完整导航（本机当前验证环境）：
+
+    source /opt/ros/humble/setup.bash
+    source /home/yugui/miniPC/my_first_nav/install/setup.bash
+    source /home/yugui/urdf_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description rmul2027_minipc_nav.launch.py \
+      slam:=false gui:=false rviz:=false
+
+仅查看 RMUL 2025 场地 + Gazebo 哨兵：
+
+    source /opt/ros/humble/setup.bash
+    source /home/yugui/miniPC/sim_ws/install/setup.bash
+    ros2 launch sentry_swurdf_description rmul_2025_sentry.launch.py
+============================================================

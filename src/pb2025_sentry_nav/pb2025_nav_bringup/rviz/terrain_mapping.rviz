@@ -1,0 +1,96 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Enabled: true
+  Global Options:
+    Background Color: 45; 48; 52
+    Fixed Frame: map
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Map
+      Enabled: true
+      Alpha: 1
+      Color Scheme: map
+      Draw Behind: true
+      Topic:
+        Value: map
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+        Depth: 1
+      Update Topic:
+        Value: map_updates
+    - Class: rviz_default_plugins/RobotModel
+      Name: Robot
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: robot_description
+        Durability Policy: Transient Local
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/LaserScan
+      Name: Obstacle Scan
+      Enabled: true
+      Color Transformer: FlatColor
+      Color: 224; 68; 38
+      Style: Points
+      Size (Pixels): 3
+      Topic:
+        Value: obstacle_scan
+        Reliability Policy: Best Effort
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Local Terrain
+      Enabled: false
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 0.5
+      Style: Points
+      Size (Pixels): 3
+      Topic:
+        Value: terrain_map
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Extended Terrain
+      Enabled: false
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Autocompute Intensity Bounds: false
+      Min Intensity: 0
+      Max Intensity: 0.5
+      Style: Points
+      Size (Pixels): 3
+      Topic:
+        Value: terrain_map_ext
+    - Class: rviz_default_plugins/PointCloud2
+      Name: Registered Scan
+      Enabled: false
+      Color Transformer: AxisColor
+      Axis: Z
+      Style: Points
+      Size (Pixels): 2
+      Decay Time: 1
+      Topic:
+        Value: registered_scan
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 12
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Pitch: 1.56
+      Yaw: 3.14
+      Target Frame: <Fixed Frame>
+Window Geometry:
+  Height: 840
+  Width: 1280

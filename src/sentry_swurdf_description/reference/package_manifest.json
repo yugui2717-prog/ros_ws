@@ -1,0 +1,2493 @@
+{
+  "package": "sentry_swurdf_description",
+  "urdf": "urdf/sentry.urdf",
+  "mesh_files": 414,
+  "unique_stl_triangles": 1007925,
+  "mesh_bytes": 50431026,
+  "sha256": [
+    {
+      "file": "C62000_1_STEP_默认_066ec0780fd88a64.stl",
+      "bytes": 39884,
+      "sha256": "f36ebf35592237bbf5fb72fabaa9ed20f24677948f7e08f7dd94ea7fcbbea30f",
+      "triangles": 796
+    },
+    {
+      "file": "CTRBOARD_H7_V1_0_240112_1_1_1_1_STEP_默认_1f7b80fba5f24658.stl",
+      "bytes": 4684,
+      "sha256": "0996bdb2bece71ed6ebf08b7007bcac10c54e8a08fb95f2f0e532674ae457ffe",
+      "triangles": 92
+    },
+    {
+      "file": "CTRBOARD_H7_V1_0_240112_1_1_1_2_STEP_默认_09b99528c27cd3fd.stl",
+      "bytes": 4684,
+      "sha256": "6484927bc51a0c5c0b6885aad70882b67ba697024554dec648d9555ed35cffef",
+      "triangles": 92
+    },
+    {
+      "file": "CTRBOARD_H7_V1_0_240112_1_1_1_A_ASM_0_STEP_默认_c536fdcce394faf3.stl",
+      "bytes": 6353234,
+      "sha256": "58b60f1a7d50f0058c5826c25724fc7d5bdf431522e07a7d6e9c85b4ce090ef1",
+      "triangles": 127063
+    },
+    {
+      "file": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "bytes": 22084,
+      "sha256": "b340e68d59b0aaaca400a58739403495405ad0c0efaaa247dcc6701d9f819939",
+      "triangles": 440
+    },
+    {
+      "file": "GM602000_17_STEP_默认_c224520fd1a40b82.stl",
+      "bytes": 30684,
+      "sha256": "450603bf938858ba8e5b15b63dc17d632078e25bd59ac2a02812147594ce758d",
+      "triangles": 612
+    },
+    {
+      "file": "M12_1000_2_STEP_默认_428c9a0b18b6ab29.stl",
+      "bytes": 4884,
+      "sha256": "4862a2c8508267594021e75bc627dd6d6ee3ef30620c8b726c057df7550af4c3",
+      "triangles": 96
+    },
+    {
+      "file": "M12_3500_3_STEP_默认_b8fd87f9e64be8e8.stl",
+      "bytes": 7084,
+      "sha256": "9837875e5e20bd13a899be6a3cd4c66d397952cb195743cf2ba4542600c38917",
+      "triangles": 140
+    },
+    {
+      "file": "M25800_2_STEP_默认_4f59846ee719dc07.stl",
+      "bytes": 4484,
+      "sha256": "4209509492623ab147a1643c809e7575823d924471560cff09069802866e0b10",
+      "triangles": 88
+    },
+    {
+      "file": "M2_100001_4_STEP_默认_ec3e3915f6f3e621.stl",
+      "bytes": 15884,
+      "sha256": "45290e9410239d128da6088297fa536f6930bda6326eb7e0f4dfef27c8a525bf",
+      "triangles": 316
+    },
+    {
+      "file": "M2_1000_2_STEP_默认_e4cfeefd2187679c.stl",
+      "bytes": 6684,
+      "sha256": "1e6887bf464a90ef8d90aaa3020499ea42ec2e885070fa78f771893033e0f7b2",
+      "triangles": 132
+    },
+    {
+      "file": "M2_45_05000_1_STEP_默认_9d9224f2414af1ca.stl",
+      "bytes": 9684,
+      "sha256": "003eee008df255062284c295550c78ae083bad233977df0de4ba3972735edd94",
+      "triangles": 192
+    },
+    {
+      "file": "M2_60001_4_STEP_默认_082ba9a149e6a868.stl",
+      "bytes": 7084,
+      "sha256": "7ac96be02017169a6df48433b94082d50306d90f606a3d8316e221c991280751",
+      "triangles": 140
+    },
+    {
+      "file": "M2_80001_2_STEP_默认_e15aec702416e540.stl",
+      "bytes": 7084,
+      "sha256": "9a05d1c647bbb1129b064e04e025e2591cd616a8667d558379eba7fc88102e0b",
+      "triangles": 140
+    },
+    {
+      "file": "M30001_1_1_STEP_默认_fa968abf7245bff5.stl",
+      "bytes": 30484,
+      "sha256": "d835df405e0207152ee08cc943cb249b7f4e334807db3e9a93cc57179fa4b93d",
+      "triangles": 608
+    },
+    {
+      "file": "M30001_2_STEP_默认_12c9f2f2c64d189f.stl",
+      "bytes": 9284,
+      "sha256": "ef88e9d037fe89e0bf9c63df06e460362f6c7542f0ece57b8edb02071f752e8d",
+      "triangles": 184
+    },
+    {
+      "file": "M3600_2_STEP_默认_dd1f784f85407fe1.stl",
+      "bytes": 4884,
+      "sha256": "344289ef2092f8f733b552e37a696e66225bd0225b3cfe214a1b2518d2b6761c",
+      "triangles": 96
+    },
+    {
+      "file": "M3800_2_STEP_默认_9561d5b4ae2eb52d.stl",
+      "bytes": 4884,
+      "sha256": "0ddbc930dde2d16e256275a039e47ef9fbfa2acd616eab8441c048762fef8257",
+      "triangles": 96
+    },
+    {
+      "file": "M3_60_1_2_STEP_默认_b7c1e54dbe4b7069.stl",
+      "bytes": 265684,
+      "sha256": "6002400f808780a70f277edd47e77feb0140d488fb62d982968c5b4b0fe3365e",
+      "triangles": 5312
+    },
+    {
+      "file": "M3_8_H8_22_X2_516D976287BA6BCD__STEP_默认_a6c8ad7ccb647d8d.stl",
+      "bytes": 12684,
+      "sha256": "2f81dcbb81634e30ebbf9145b642ec237c6c23b4042fb34a6b43f2e0dbb3e9b5",
+      "triangles": 252
+    },
+    {
+      "file": "M3_M3_1400_1_1_STEP_默认_fb36e304560e8dd8.stl",
+      "bytes": 21884,
+      "sha256": "fbaaed08d52300776e40c2c5fa895eb7f779b6615ec5c2d38a076a7cb64ff43b",
+      "triangles": 436
+    },
+    {
+      "file": "M3_X2_00D7_X0_14_X2_87BA6813_X0_STEP_默认_f73e19d90f9af003.stl",
+      "bytes": 7884,
+      "sha256": "c9e0d59f54f89d59b970a0cca27c8a01813d44b3f7b07425078fd9473e439edb",
+      "triangles": 156
+    },
+    {
+      "file": "M3_X2_00D7_X0_18_X2_87BA6813_X0_STEP_默认_a1e87f860328fe73.stl",
+      "bytes": 7884,
+      "sha256": "c4dc357994a2bc042f78b92f01c5f5d29f066ddbb8c4439529da4a37a34accc7",
+      "triangles": 156
+    },
+    {
+      "file": "M3_X2_00D7_X0_20_X2_94DC67F1_X0_STEP_默认_929d4cf384c0d085.stl",
+      "bytes": 4484,
+      "sha256": "f359bcf64a4330819585f5b69b42c1294663cee34d75dc4c9faa56b44c3e62ba",
+      "triangles": 88
+    },
+    {
+      "file": "M3_X2_00D7_X0_5_6_X2_5C3C9F9967_STEP_默认_7550a59387ed154a.stl",
+      "bytes": 4484,
+      "sha256": "9e96e9b969e6baa86b9f61cb9674dae7d19b7cf3d750d951546cef323ca5aa2c",
+      "triangles": 88
+    },
+    {
+      "file": "M3_X2_00D7_X0_5_8_X2_5355901A94_STEP_默认_6b9343242cdf4f21.stl",
+      "bytes": 6684,
+      "sha256": "3f7920b0b4f0adac04c03a6e8ac463d690e3df09de3dbc746b72d1a0cc9671bd",
+      "triangles": 132
+    },
+    {
+      "file": "M3X1000_4_STEP_默认_fbe82049a65bdd6b.stl",
+      "bytes": 4884,
+      "sha256": "c1fffc432347117f273aa57e3d8d5045e6340c6fd728be9fdf1dd7ac2c23b8cd",
+      "triangles": 96
+    },
+    {
+      "file": "M3X25_500_1_1_STEP_默认_a9579ddd1be61bb5.stl",
+      "bytes": 3084,
+      "sha256": "86b07967bc1858dceec03c14961392d0fa6240361a2ac78549b0ff8e75f072ce",
+      "triangles": 60
+    },
+    {
+      "file": "M40001_4_STEP_默认_dcedbabf37285614.stl",
+      "bytes": 9284,
+      "sha256": "b50bfa86de0f9574a8a170fe0dbcca7ae6fb68d807c3b2ff3eb387769ddc5d5c",
+      "triangles": 184
+    },
+    {
+      "file": "M4_2000_3_STEP_默认_7a3395aa7ee0b36e.stl",
+      "bytes": 7484,
+      "sha256": "6c358d4fbb0f6994e084d24e0b3809b962155764fc712a992c3dd35320c6ec3f",
+      "triangles": 148
+    },
+    {
+      "file": "M4_800_2_STEP_默认_7e2ce1c9b7df2c2b.stl",
+      "bytes": 4884,
+      "sha256": "aa5efd1e74205129cf5066372b3bbb3831717734badc6698d419fc17c271f9a3",
+      "triangles": 96
+    },
+    {
+      "file": "M4_X2_00D7_X0_35_X2_94DC67F1_X0_STEP_默认_d8bb1eff67e50424.stl",
+      "bytes": 6684,
+      "sha256": "9614491201b188977a33877715fb90176c576fefddef284cc408708a0e7a6fe0",
+      "triangles": 132
+    },
+    {
+      "file": "M4X1700_2_STEP_默认_342e37b61b06f3b5.stl",
+      "bytes": 4484,
+      "sha256": "8ce029f7df31be21a8b49222f82b494c08cee6f00d8ffeb706ca1dc14fc5bdab",
+      "triangles": 88
+    },
+    {
+      "file": "M50001_8_STEP_默认_9d595a19159c102d.stl",
+      "bytes": 11084,
+      "sha256": "54d30abe3a5f556df0e9a27a24762a6b357cc0a099cfaa399a6b87fdb81e40d7",
+      "triangles": 220
+    },
+    {
+      "file": "M50002_3_STEP_默认_24038e326accd16a.stl",
+      "bytes": 9284,
+      "sha256": "66751894ecc4a1d0841752130bb0c9a815441e8830a8d3b047a0e97792590214",
+      "triangles": 184
+    },
+    {
+      "file": "M5_3500_9_STEP_默认_60df3dfa6a493206.stl",
+      "bytes": 4484,
+      "sha256": "dbf0abf2374744c6ff1f5b196443b1cb8bc674a1eba01a2a1ca457c9c160b619",
+      "triangles": 88
+    },
+    {
+      "file": "M6_25_110001_17_STEP_默认_ad0d0850fdf340ef.stl",
+      "bytes": 9884,
+      "sha256": "a2a06bb9e403bd3acf3e9eed9983177cf3a6d44c39a9e343d62cfa0a0b67bed0",
+      "triangles": 196
+    },
+    {
+      "file": "MGN9H0001_3_STEP_默认_52af54c349181a3b.stl",
+      "bytes": 33484,
+      "sha256": "c10298b7c5d8876f9397cf026b3c0b2bc0d57b861af41819f22318f2b43cabe8",
+      "triangles": 668
+    },
+    {
+      "file": "MGN9R00_4_STEP_默认_aaee1910ef288bb1.stl",
+      "bytes": 28684,
+      "sha256": "3dea86373955e5c18f3f34858c04abf62f92751b07f77844629830bdd7068772",
+      "triangles": 572
+    },
+    {
+      "file": "mid360固定_STEP_默认_57152c70f57d074a.stl",
+      "bytes": 36084,
+      "sha256": "e375ecb29f29910ce514d72467cbe3b6cada22be0dea768faccb60fdc8311e78",
+      "triangles": 720
+    },
+    {
+      "file": "mid360固定侧板_STEP_默认_3cd0c935ccbcb461.stl",
+      "bytes": 142784,
+      "sha256": "a96becfbf625e46b91c46cb31c245ba8417b64fc9bb7523ed06863dd3aa36b2b",
+      "triangles": 2854
+    },
+    {
+      "file": "MID_360_4_1_STP_1_stp_STEP_默认_c127c5924879b2bd.stl",
+      "bytes": 125284,
+      "sha256": "9515955a60fdb18cf08cb0d11f9426d3a1adf614d0d6c267bed8fbe3b9bb2c12",
+      "triangles": 2504
+    },
+    {
+      "file": "MID_360_4_2_STP_1_stp_STEP_默认_de077ffd1c451409.stl",
+      "bytes": 221984,
+      "sha256": "1e371d8261ea1f81e92fa997a8a38a36c9f68cc8833bcd1710a85d88599e3bc8",
+      "triangles": 4438
+    },
+    {
+      "file": "MID_360_4_3_STP_1_stp_STEP_默认_5ab9434bb75ca34d.stl",
+      "bytes": 315984,
+      "sha256": "88e2c6a1b5f9375c2191c5842240a53979fb0aa4cb63f2ac2606151e0b6e5bd3",
+      "triangles": 6318
+    },
+    {
+      "file": "MID_360_4_4_STP_1_stp_STEP_默认_72a87af050ff4819.stl",
+      "bytes": 4384,
+      "sha256": "1a5a544629cd5e4bd216f79c8cc51d83b146d35d75a6ded9d33067a38f8a3f4b",
+      "triangles": 86
+    },
+    {
+      "file": "MID_360_4_5_STP_1_stp_STEP_默认_f2588c7ee47ac2e6.stl",
+      "bytes": 4584,
+      "sha256": "6cb2894325ef4e979026c6d8152a758e34cfc52ba0a876d5f376c068dbe626e8",
+      "triangles": 90
+    },
+    {
+      "file": "MID_360_4_6_STP_1_stp_STEP_默认_d1176fb29a28f664.stl",
+      "bytes": 4384,
+      "sha256": "198f215145c6ad1876819329912c038769effcac66b703142ebf0672f5a5d7fd",
+      "triangles": 86
+    },
+    {
+      "file": "MID_360_4_7_STP_1_stp_STEP_默认_799d3e18a8074a3d.stl",
+      "bytes": 4584,
+      "sha256": "d705e41811a01a60f0447526da5f30d67aa0f86125eba87bb56062cef427078f",
+      "triangles": 90
+    },
+    {
+      "file": "MID_360_4_ASM_STP_1_stp_STEP_默认_fdad0e65268f73ee.stl",
+      "bytes": 4405984,
+      "sha256": "8866ba79bac9e3a55bf4c3abb4156e18c1708a22eb16e0ce48261debdcc3e77f",
+      "triangles": 88118
+    },
+    {
+      "file": "mid固定侧板_STEP_默认_13795d115bd04add.stl",
+      "bytes": 27084,
+      "sha256": "fdf84e74c7422ee08a6d399c01c4fb2d3d87296b4090b5f3141add3645d0b11c",
+      "triangles": 540
+    },
+    {
+      "file": "n_0002_5_STEP_默认_7c5add32337ec32d.stl",
+      "bytes": 15484,
+      "sha256": "7156807930787da12e8ac44169739cf0f71bda2a28335b5e7efcf7c257b6816a",
+      "triangles": 308
+    },
+    {
+      "file": "n_0003_3_STEP_默认_db0034eaf23bc7db.stl",
+      "bytes": 22484,
+      "sha256": "ee86152d7325efed7a15a5bf66403331bb500f1d307ead2764a1b04a1260cb69",
+      "triangles": 448
+    },
+    {
+      "file": "n_0004_2_STEP_默认_8c83877019bce9a7.stl",
+      "bytes": 22484,
+      "sha256": "272756507e225d5fbd5aa659a61ddcb1c299ebc8e35af674b20d95bd9552f96e",
+      "triangles": 448
+    },
+    {
+      "file": "n_0005_18_STEP_默认_112ebb0a88a5322a.stl",
+      "bytes": 63484,
+      "sha256": "600e4b46a7dfca02d53ac9d643dba3692cf7d70820388ccfb1d7980db2f80a81",
+      "triangles": 1268
+    },
+    {
+      "file": "n_0006_16_STEP_默认_a9bf3f3a6c3b9006.stl",
+      "bytes": 167884,
+      "sha256": "50425ba490ab7cf74547cecdad3ae01332713bff288ea9662c53c5dc5cf131cc",
+      "triangles": 3356
+    },
+    {
+      "file": "n_0007_3_STEP_默认_9d60aef87d1406fb.stl",
+      "bytes": 27284,
+      "sha256": "d5512ecddb3c627a21abbc48dcb428fb600ff90d8daa2bbd9c6fa0e7c2b1f854",
+      "triangles": 544
+    },
+    {
+      "file": "n_0008_12_STEP_默认_55cfc61ffbab0d81.stl",
+      "bytes": 148084,
+      "sha256": "72572a0071b0ffe026b78da254ca052ab5e19e75c381c131cf7fdbc5dcbdb746",
+      "triangles": 2960
+    },
+    {
+      "file": "n_0009_5_STEP_默认_d8ed02c67f9b4f7d.stl",
+      "bytes": 51484,
+      "sha256": "20c52c55204eb572e319e1128c3e162d63452f78fd47961cd62b96b261938355",
+      "triangles": 1028
+    },
+    {
+      "file": "n_0011_1_STEP_默认_0c232c3ea941eecd.stl",
+      "bytes": 22884,
+      "sha256": "26a33306db97e6eef5296704deb059b696c65d38fba3369b93c0c5e6f9f77df1",
+      "triangles": 456
+    },
+    {
+      "file": "n_0013_1_2_STEP_默认_9075791d01448af7.stl",
+      "bytes": 43284,
+      "sha256": "773d2ad8c6ad6dd99d4b9b0fd47077f801a6631cf5eb8b9be411324870909a3d",
+      "triangles": 864
+    },
+    {
+      "file": "n_0013_1_STEP_默认_6d3ebd69c9f35cfa.stl",
+      "bytes": 89484,
+      "sha256": "411bd125c716fb78654b221c3c1ea02a305f5f14d40bdba7cbbfe9f249160462",
+      "triangles": 1788
+    },
+    {
+      "file": "n_0014_1_1_STEP_默认_e486b89156b6224f.stl",
+      "bytes": 443684,
+      "sha256": "1da1198e1b258a71d2903af592d9f122965cd91c9eaeec60fa4aecee58c52f80",
+      "triangles": 8872
+    },
+    {
+      "file": "n_0014_24_STEP_默认_069c4ec874182b7f.stl",
+      "bytes": 163084,
+      "sha256": "155a6768aeff252cc0629134e83f13889b927c9a87fcb16db49dd71ea4747b04",
+      "triangles": 3260
+    },
+    {
+      "file": "n_0015_1_1_STEP_默认_764e02a537b6c65f.stl",
+      "bytes": 377084,
+      "sha256": "a5de033ae6220e362554f2101a448252e5b131cf012496ea60ada0d8d073b901",
+      "triangles": 7540
+    },
+    {
+      "file": "n_0015_25_STEP_默认_ccda2aff7993328a.stl",
+      "bytes": 232984,
+      "sha256": "fa61a78466fbbd051c97d754486cf978ae45a0a584afc7f24f12096811ed0d00",
+      "triangles": 4658
+    },
+    {
+      "file": "n_0016_8_STEP_默认_59ec653cbbbe6111.stl",
+      "bytes": 48084,
+      "sha256": "b77c388449c929afe55ed51c1ce181bb3ce063494fda76cf6b179ed0e4d7f1e1",
+      "triangles": 960
+    },
+    {
+      "file": "n_0019_21_STEP_默认_1080c915cf720ce7.stl",
+      "bytes": 138684,
+      "sha256": "3feb016a4e58fadffa7d7f96d325dab883b2ed9b522256b970207f140506d17d",
+      "triangles": 2772
+    },
+    {
+      "file": "n_001_18_STEP_默认_f1cbff5271c38a37.stl",
+      "bytes": 731784,
+      "sha256": "4cb51758687f1c5b1261dfc716c977b7fe7c23a9b722c27933b454ac63804161",
+      "triangles": 14634
+    },
+    {
+      "file": "n_001_8_STEP_默认_9a07ba11eb915b02.stl",
+      "bytes": 640384,
+      "sha256": "24f029532399e891966ee092935d69ec6e840c55c87c0f9915e7e455ee4bfbe0",
+      "triangles": 12806
+    },
+    {
+      "file": "n_001_997593_1_1_STEP_默认_c5b94b8d39f6245b.stl",
+      "bytes": 60184,
+      "sha256": "ec30dd6f952fd2564fd129b4f2329c514e07ecd64781e482ad12bbed82b10b3e",
+      "triangles": 1202
+    },
+    {
+      "file": "n_0020_21_STEP_默认_d28f7c599164e259.stl",
+      "bytes": 131284,
+      "sha256": "e72cb41ee3029f292920c6ceb2d4b822154e1b5172bac48a7f38adb529af63c7",
+      "triangles": 2624
+    },
+    {
+      "file": "n_0021_4_STEP_默认_4e35eb350c3965cc.stl",
+      "bytes": 10484,
+      "sha256": "8762644c76afa29e5eef0314aa719c1027b3e6dd230c8032e5d99fa06390bf52",
+      "triangles": 208
+    },
+    {
+      "file": "n_0022_6_STEP_默认_0a43b68e60c44250.stl",
+      "bytes": 136884,
+      "sha256": "cfaca9c98197b6009b6ffe46100929d5ae2d7db2a2a8157c220c12d4142d57e6",
+      "triangles": 2736
+    },
+    {
+      "file": "n_0023_18_STEP_默认_a2d010c40498ec31.stl",
+      "bytes": 59284,
+      "sha256": "93453182ddeb9ca9ba625f0f24090ba00acffaa4c2ab628e98e694f8d7dd2f4b",
+      "triangles": 1184
+    },
+    {
+      "file": "n_0024_7_STEP_默认_4aa72cad9407e938.stl",
+      "bytes": 59284,
+      "sha256": "c2287646f3223dc7d01988750fcf13784d4cf459210e38ab84acc6392974e870",
+      "triangles": 1184
+    },
+    {
+      "file": "n_0026_82_STEP_默认_78e1ed50ce8e16d4.stl",
+      "bytes": 61884,
+      "sha256": "c505cdd275ce27d86d2f7038d641508d632d4a02b8b32985bed12fb22cb40aa6",
+      "triangles": 1236
+    },
+    {
+      "file": "n_0027_15_STEP_默认_87182bb602c5804b.stl",
+      "bytes": 61084,
+      "sha256": "ff7a96ecedcceb17708100df8b64525dfe38c54e915caa48cc6c4ea1af878f7f",
+      "triangles": 1220
+    },
+    {
+      "file": "n_002_224127_1_1_STEP_默认_4b8db21e9c2bdb76.stl",
+      "bytes": 10484,
+      "sha256": "d42faee1059748658022fbf8bde69e8cac24ed7962a5e6386a9104c4d6c3b0c8",
+      "triangles": 208
+    },
+    {
+      "file": "n_0033_9_STEP_默认_c26b2037c899ca9f.stl",
+      "bytes": 15484,
+      "sha256": "cd688946f01619da0c79c8df2827d003ec59f50a00b3d8ecead2c546dc0acb12",
+      "triangles": 308
+    },
+    {
+      "file": "n_0034_7_STEP_默认_4db8a51a2168fb9f.stl",
+      "bytes": 54884,
+      "sha256": "b33f42654c51234d973c7bfde77c5df6d548a37c8ea00e079f771c1a304e5fef",
+      "triangles": 1096
+    },
+    {
+      "file": "n_0035_30_STEP_默认_c798c320a2f5ccf7.stl",
+      "bytes": 100484,
+      "sha256": "ed41c6b6517c4e2317066938a6156e8bdc9013927585a417ac1e2b6169c6fa09",
+      "triangles": 2008
+    },
+    {
+      "file": "n_0036_6_STEP_默认_0afdb2e47a0384a3.stl",
+      "bytes": 145584,
+      "sha256": "b613889ccfc00b1113678cfe718bd84fdf316d8c293e8c1f32c71217a10faf86",
+      "triangles": 2910
+    },
+    {
+      "file": "n_0037_8_STEP_默认_3fd42742d0e96783.stl",
+      "bytes": 173884,
+      "sha256": "08728c7796f47e1f626c4c10b5c7ab98b76f9830f769bcc7143e26fe232edc28",
+      "triangles": 3476
+    },
+    {
+      "file": "n_0038_10_STEP_默认_f698f0caf850c772.stl",
+      "bytes": 37084,
+      "sha256": "c2f8954ff6d4075bf13cde495edae20e90dc6e168cec764f8e3d52f1fac7e348",
+      "triangles": 740
+    },
+    {
+      "file": "n_003_1214797_1_1_STEP_默认_efe046f0745cd526.stl",
+      "bytes": 684,
+      "sha256": "2783fd6ac196a06631176c8ae221ecafef0a98e8bac171b7eade1a4bcff9f31e",
+      "triangles": 12
+    },
+    {
+      "file": "n_003_2886254_1_1_STEP_默认_690371ff8a672830.stl",
+      "bytes": 79584,
+      "sha256": "5d8a98f6313b0291f0d230d6149716d62b55ea508eb8a34cf7d7dc893c9c5467",
+      "triangles": 1590
+    },
+    {
+      "file": "n_0040_7_STEP_默认_03930bf0ea94b093.stl",
+      "bytes": 134084,
+      "sha256": "afde9c71cd02dce4bbc5639df64a29e9f1449fc95e72f350718fb8248695b88e",
+      "triangles": 2680
+    },
+    {
+      "file": "n_0041_30_STEP_默认_83b324f656ed3da4.stl",
+      "bytes": 16084,
+      "sha256": "7e5bd4e3f0b31675168fa6bd13e99a997f35ad8a4c48019fccc3c7d96dfbb2fb",
+      "triangles": 320
+    },
+    {
+      "file": "n_0043_39_STEP_默认_0f6e2bb7238e93e5.stl",
+      "bytes": 43184,
+      "sha256": "31c4da53a27825dc857612b3da43d3d2c9aeb9fb27da5f025310e83ffeee7dba",
+      "triangles": 862
+    },
+    {
+      "file": "n_0044_3_STEP_默认_3147d567f483da0b.stl",
+      "bytes": 9684,
+      "sha256": "98e50e1b70ebbd67de353db6b0af9deace22e36ed027d4813f0b0d2b78f9dd0e",
+      "triangles": 192
+    },
+    {
+      "file": "n_004_1271471_1_1_STEP_默认_e051966991cdd577.stl",
+      "bytes": 684,
+      "sha256": "7e5a28ece75805e47a43b5f46247b2b3355e41096dc3653f6bd0775d4a916530",
+      "triangles": 12
+    },
+    {
+      "file": "n_004_1898285_1_1_STEP_默认_c660876fff9209ef.stl",
+      "bytes": 6084,
+      "sha256": "60960353e218f6b686f7bf8f530ac85aa78fb197f3a3f6842e232ca0193cd3fe",
+      "triangles": 120
+    },
+    {
+      "file": "n_004_3_STEP_默认_0364bba6a87947c8.stl",
+      "bytes": 152084,
+      "sha256": "0e80bbe20f2374806382b90a1a3cff48e3d259ceb68623a50efa22c7f8420af8",
+      "triangles": 3040
+    },
+    {
+      "file": "n_0051_11_STEP_默认_91ef979d13a62ef1.stl",
+      "bytes": 204284,
+      "sha256": "d31d21e86c792b2edf49c5f75d48481eda7d32099857178fded5e0db35938b34",
+      "triangles": 4084
+    },
+    {
+      "file": "n_0052_61_STEP_默认_4226cd1bec3fcdc5.stl",
+      "bytes": 570884,
+      "sha256": "48857af9f6360b1843df298c403272911cb194bc4e84f751dc0c4c84f23ba85b",
+      "triangles": 11416
+    },
+    {
+      "file": "n_0053_7_STEP_默认_1564c4a14deff9ca.stl",
+      "bytes": 182484,
+      "sha256": "35e05c95353516f0d892f525ca2de676d408382668e4a01cd2466245de422e77",
+      "triangles": 3648
+    },
+    {
+      "file": "n_0055_14_STEP_默认_512e6922fede811c.stl",
+      "bytes": 526284,
+      "sha256": "3612ff6c4d9b22985bb56dadb8d5216b68791ce875e2a3b74af332f46cabc666",
+      "triangles": 10524
+    },
+    {
+      "file": "n_0056_7_STEP_默认_5d59eb5591a7324d.stl",
+      "bytes": 222684,
+      "sha256": "3686d67e63f4799caf8af687aaf0f796101398d41fdc5f375b535485db8c8c8f",
+      "triangles": 4452
+    },
+    {
+      "file": "n_0058_61_STEP_默认_cca401905ccbc43b.stl",
+      "bytes": 245884,
+      "sha256": "9adfbb593e5bdbd1ce6f052d95e8725e62772621e78d20ca73fbe2059587790c",
+      "triangles": 4916
+    },
+    {
+      "file": "n_005_1_1_STEP_默认_451143f299dfb7dc.stl",
+      "bytes": 684,
+      "sha256": "12e30102a83720783de065730e93d1de14b47be0a5d4daff8e2f609eb49d2eb2",
+      "triangles": 12
+    },
+    {
+      "file": "n_0060_2_STEP_默认_2be2f16b1cbb551c.stl",
+      "bytes": 75284,
+      "sha256": "e106da097bbc095a79c1c37a2a62dff85ee9f766f3577aac378b27a8a125d5a5",
+      "triangles": 1504
+    },
+    {
+      "file": "n_0061_21_STEP_默认_8b5ad486e3d5f3ee.stl",
+      "bytes": 191784,
+      "sha256": "bd5551cb290d99ba73a6d578061763da971444e59207af2a867449e950648457",
+      "triangles": 3834
+    },
+    {
+      "file": "n_0062_51_STEP_默认_400b978833045e1d.stl",
+      "bytes": 410284,
+      "sha256": "23394e9eee9175c98254c22de1b3a13411b71aabeddb07bc999ad491095a3c9b",
+      "triangles": 8204
+    },
+    {
+      "file": "n_0063_5_STEP_默认_8df6121580534696.stl",
+      "bytes": 198284,
+      "sha256": "977843b41137cedc90a179cb2ff3c5cfded282d0e8f8454a605fe54ea2efe1d9",
+      "triangles": 3964
+    },
+    {
+      "file": "n_006_1_1_STEP_默认_bc68929cd41b2cce.stl",
+      "bytes": 684,
+      "sha256": "a7747473e52ab046b98986538b2b10fcc41b5955ec38df0a48a94dfd908db3b9",
+      "triangles": 12
+    },
+    {
+      "file": "n_0070_6_1_STEP_默认_5631b219754aa6e9.stl",
+      "bytes": 264084,
+      "sha256": "61f97644e75bbc5e085d8a863f16ed136d0edd8691a341306413860bda3fb951",
+      "triangles": 5280
+    },
+    {
+      "file": "n_0070_6_2_STEP_默认_1c1ef44afaf22306.stl",
+      "bytes": 1884,
+      "sha256": "5ffdee564a94bf700031d89e6828801b7b1335e1058c1a840bffd8b03a856ee7",
+      "triangles": 36
+    },
+    {
+      "file": "n_0070_6_3_STEP_默认_8e138b9c16711fe6.stl",
+      "bytes": 1884,
+      "sha256": "a3313eae7e627d8cf3aa0f20a45d0d32be764d5cdb430e31f6ed62e98c93fbd6",
+      "triangles": 36
+    },
+    {
+      "file": "n_0070_6_4_STEP_默认_a09b6a55469ac9fa.stl",
+      "bytes": 2484,
+      "sha256": "c89b24ae34ac2df35ebe9ecc62c3a1bec80db889b2fb617087c05854cae4d9e7",
+      "triangles": 48
+    },
+    {
+      "file": "n_0070_6_5_STEP_默认_deb829a17f6b57f2.stl",
+      "bytes": 1884,
+      "sha256": "ad268336cf664f2368da14747645d3d22fb703a4d040ef1b86a1fca2115c92f3",
+      "triangles": 36
+    },
+    {
+      "file": "n_0070_6_6_STEP_默认_1a3bed5dea1c4a1f.stl",
+      "bytes": 1884,
+      "sha256": "d94f6b9cb071ff1935259da6128500e322051bcee2b0d118ff50ea256dfec211",
+      "triangles": 36
+    },
+    {
+      "file": "n_0071_16_1_STEP_默认_a5be50a346f54094.stl",
+      "bytes": 272684,
+      "sha256": "f44639bda4f88aa68baaff19e3f616be85d40bd672ca8ae44692d374b2d7eb90",
+      "triangles": 5452
+    },
+    {
+      "file": "n_0071_16_2_STEP_默认_0e5cd3c99832840e.stl",
+      "bytes": 1884,
+      "sha256": "08a8e791079875f11f1a7cf5852b6a9d91ad4a2d05ecec8ed0a38c7999668c75",
+      "triangles": 36
+    },
+    {
+      "file": "n_0071_16_3_STEP_默认_ce38d93068b9040d.stl",
+      "bytes": 1884,
+      "sha256": "91399333af561344a1a7dff2643ec81647dd180e608583c589b8ace0f138b66d",
+      "triangles": 36
+    },
+    {
+      "file": "n_0071_16_4_STEP_默认_aab7e0320b4c5218.stl",
+      "bytes": 2484,
+      "sha256": "23ee41f2055ddbe3ca04ec22b2990363e4a5aa1fb599b273c3c4db3026c1c8d3",
+      "triangles": 48
+    },
+    {
+      "file": "n_0071_16_5_STEP_默认_e1cffcd243109f83.stl",
+      "bytes": 1884,
+      "sha256": "7edc280be793f65ea8ab49d2bb85879c40fd3841d0b528f50b8e1b9d1966026a",
+      "triangles": 36
+    },
+    {
+      "file": "n_0071_16_6_STEP_默认_222e083da6201fbb.stl",
+      "bytes": 1884,
+      "sha256": "5c6c311a7e57b1dc4c6164f9833a0e50b30ec2e9228c1ce18e8deb17feea1cff",
+      "triangles": 36
+    },
+    {
+      "file": "n_0072_2_STEP_默认_bede45be3ab61da5.stl",
+      "bytes": 73884,
+      "sha256": "7adcc11a0eaa78f43fe11eddf45d1334d61bbe550f82b4bdd127cf4f95ee9d7f",
+      "triangles": 1476
+    },
+    {
+      "file": "n_0073_7_STEP_默认_749296f48d33bcab.stl",
+      "bytes": 13484,
+      "sha256": "8359a896b6514033ed0f19f43f6cbb67e732a58ed53389fec57f2e98fd1421df",
+      "triangles": 268
+    },
+    {
+      "file": "n_0074_8_STEP_默认_b9acd14ddc618a71.stl",
+      "bytes": 9884,
+      "sha256": "19637614206d0a2b09c90ad65add00838be1045c73a4cfb7e62bd4b0d45f06ba",
+      "triangles": 196
+    },
+    {
+      "file": "n_007_32_STEP_默认_2ef1be406cb5844b.stl",
+      "bytes": 181684,
+      "sha256": "489b6ddd33fb5bbcee8221feeff645ae10a01403099ef40fd8748d770fbf8473",
+      "triangles": 3632
+    },
+    {
+      "file": "n_007_3_STEP_默认_c9e7c2ecdfd2ec67.stl",
+      "bytes": 14784,
+      "sha256": "e3d60079089dd1453c799d8bfc963dab802928b0a65d65a6531bfc66a9a42cc6",
+      "triangles": 294
+    },
+    {
+      "file": "n_007_4_STEP_默认_7690deed716df54d.stl",
+      "bytes": 13484,
+      "sha256": "2417ab29ecced0a334c1c1c88d10f059ada1b79069bf5bb2c554cb2c17ea9620",
+      "triangles": 268
+    },
+    {
+      "file": "n_0084_11_STEP_默认_575694fa0130a6dd.stl",
+      "bytes": 203684,
+      "sha256": "a13dff1d0ae3c9c963bf666ee85419909736f2f30ffa92ce3b86015a67b62014",
+      "triangles": 4072
+    },
+    {
+      "file": "n_0085_11_STEP_默认_def66742515f95f0.stl",
+      "bytes": 12284,
+      "sha256": "c0e4d23773297bd81a9ec450b728b27d8eccc9fa77b002ef9e6c507f30863190",
+      "triangles": 244
+    },
+    {
+      "file": "n_0086_36_STEP_默认_b1985f1aa7f04fa7.stl",
+      "bytes": 345384,
+      "sha256": "f6a0d32765f9f1388b8dfeede40d3e6c2b9b3908c1c2fc65fa7b3ec392d535be",
+      "triangles": 6906
+    },
+    {
+      "file": "n_0087_61_STEP_默认_3dce546cd5e0404d.stl",
+      "bytes": 206484,
+      "sha256": "b12d5edeeec5d4047d2963ad4fd4c94943757b4bbb9064c4c536ba5465bd4956",
+      "triangles": 4128
+    },
+    {
+      "file": "n_0088_206_STEP_默认_3255c8dde3171a19.stl",
+      "bytes": 419784,
+      "sha256": "7a999c8d045164d851526673b469467e49355f8fe2e01040eb90b2d17ae8ef32",
+      "triangles": 8394
+    },
+    {
+      "file": "n_0089_5_STEP_默认_24cfbc814e24e89d.stl",
+      "bytes": 21284,
+      "sha256": "55f3ba76e123f0bc1931d6acb6d3f780caab328285e146dffc30eb6f37bff68b",
+      "triangles": 424
+    },
+    {
+      "file": "n_008_5_STEP_默认_ca4c6b4e8cb58657.stl",
+      "bytes": 33684,
+      "sha256": "c7180928d61b8e32d98a2d3d8f6649831ab263c97ade204f2c627f40a3ca8a30",
+      "triangles": 672
+    },
+    {
+      "file": "n_0093_6_STEP_默认_992479a27f9c59df.stl",
+      "bytes": 55584,
+      "sha256": "3a221645bd5714bdd4b0aa751af783cdea74a079624f941109c933c0bb900657",
+      "triangles": 1110
+    },
+    {
+      "file": "n_0098_83_STEP_默认_c9daf69d2029e595.stl",
+      "bytes": 173284,
+      "sha256": "edf82d979db466902f0424ca5a99efa41770c7583c9d08d40b59557700b24225",
+      "triangles": 3464
+    },
+    {
+      "file": "n_009_17_STEP_默认_cd49f561a6ecbd3d.stl",
+      "bytes": 79084,
+      "sha256": "9856813adb570c6d48b2e06c1af3f38b06c1683082b5b599a20dfdac2d856706",
+      "triangles": 1580
+    },
+    {
+      "file": "n_009_22_STEP_默认_3137eb6677ef7d3f.stl",
+      "bytes": 34684,
+      "sha256": "31ab5a247f24d583b0f52d39d8f2ec01212246b9d64e2372766a4fe73db5d6e7",
+      "triangles": 692
+    },
+    {
+      "file": "n_009_2_STEP_默认_cc9ebf10c21848cc.stl",
+      "bytes": 7284,
+      "sha256": "937a88fb120ee8224a5c80b335d7cf296322b395e064e60295e4c63e2b80c144",
+      "triangles": 144
+    },
+    {
+      "file": "n_009_9_STEP_默认_6bde18cbd58b8d01.stl",
+      "bytes": 79084,
+      "sha256": "8c9e35ea888cdb02ad84b1e53f67d61a3fdf336bc3125f2f9508ff4f51ec7205",
+      "triangles": 1580
+    },
+    {
+      "file": "n_00_28_STEP_默认_07b5c2274fa5e692.stl",
+      "bytes": 211084,
+      "sha256": "941da94e7204467c3cbf325fd68f08d943e8aa11ec98584eb507c57381ff02c3",
+      "triangles": 4220
+    },
+    {
+      "file": "n_00_3_STEP_默认_5a7d922b03788bf6.stl",
+      "bytes": 7684,
+      "sha256": "68b1c0e17709cd3e7744116e2c2adcf19afca6a9807db207fb27c6b1c93bce65",
+      "triangles": 152
+    },
+    {
+      "file": "n_00_4_1434_1_STEP_默认_a9e9d98b3cae4c81.stl",
+      "bytes": 50084,
+      "sha256": "7d48c92824237bcc7029c56f2205d0ae0eeb23d7531802df81d93d48b33b8858",
+      "triangles": 1000
+    },
+    {
+      "file": "n_0100_4_STEP_默认_ef5577121cf2d070.stl",
+      "bytes": 6684,
+      "sha256": "1f7a7136374b61ef3a543a4ba1703f2a368c2fc60699a773795bb2a91e9f5347",
+      "triangles": 132
+    },
+    {
+      "file": "n_0102_53_STEP_默认_16d6089d80eb32d0.stl",
+      "bytes": 120284,
+      "sha256": "60172eff6a7a85b68ae838e1cd398f3a1948a91f09be8b3b46d1cb94021c251c",
+      "triangles": 2404
+    },
+    {
+      "file": "n_0103_8_STEP_默认_d69878977d6ad3b0.stl",
+      "bytes": 25484,
+      "sha256": "a483bf079def81c91f38186084ec791ee4b459451b3ba034fc55e77734e5dda7",
+      "triangles": 508
+    },
+    {
+      "file": "n_0104_52_STEP_默认_9fd69e565f06f400.stl",
+      "bytes": 136684,
+      "sha256": "bf90a0c4542e3dbdd16087aaafca4076b731211a841da6dbbb432e8c4cdd8b33",
+      "triangles": 2732
+    },
+    {
+      "file": "n_0105_13_STEP_默认_e436de7501ed0c14.stl",
+      "bytes": 23884,
+      "sha256": "4ae3b1c5f331b8c531df1b9705181db758424ccbe7ef6074f0951e103f3acbb9",
+      "triangles": 476
+    },
+    {
+      "file": "n_0106_24_STEP_默认_ec6c989411642835.stl",
+      "bytes": 124684,
+      "sha256": "1c8c19450f1089425077ea2e06b5d2424362a73d26aeb3f39fd59cf18f3fe798",
+      "triangles": 2492
+    },
+    {
+      "file": "n_0107_4_STEP_默认_4f1f1f679854b53b.stl",
+      "bytes": 12684,
+      "sha256": "20ab119b3147e3ed486c61f12faf8cbdc84c110ce46711cac8ac74f76975548f",
+      "triangles": 252
+    },
+    {
+      "file": "n_0108_5_STEP_默认_5bdedb9cc53cab49.stl",
+      "bytes": 3974584,
+      "sha256": "9e584c74329f57ff05e9967b360dfab9bf81e08df8688cd3f95d6ab6a1480bb3",
+      "triangles": 79490
+    },
+    {
+      "file": "n_0110_3_STEP_默认_03e3e72474293320.stl",
+      "bytes": 24284,
+      "sha256": "39e17b25e83948508f501c55314c0194653ae6dcbff98054dff699d7d7ff39f2",
+      "triangles": 484
+    },
+    {
+      "file": "n_0111_58_STEP_默认_f72a431bdfdbc0c0.stl",
+      "bytes": 48684,
+      "sha256": "a5535d5fa7ab4709767782526de589f3d359d70cada6de96b41bdb2f1bc64171",
+      "triangles": 972
+    },
+    {
+      "file": "n_0112_92_STEP_默认_afe817f0a9d8e8f1.stl",
+      "bytes": 48484,
+      "sha256": "3016e8f6454dc951a1d3ae7c4209a318328e3e96bce8febd20ca385ea78005ca",
+      "triangles": 968
+    },
+    {
+      "file": "n_0114_12_STEP_默认_06f80d2ca65bbc3c.stl",
+      "bytes": 62284,
+      "sha256": "93b8e4c2db373bf347f1472165a109cff971e8cac4036ae2ad9291ca0230bb31",
+      "triangles": 1244
+    },
+    {
+      "file": "n_0116_22_STEP_默认_c834a485a1b73a47.stl",
+      "bytes": 81684,
+      "sha256": "bbe169d1d37c6a91cf0011bcbc476396705f0122d6b45897e502692315c8b340",
+      "triangles": 1632
+    },
+    {
+      "file": "n_0117_10_STEP_默认_bbc7fcbab0a695cf.stl",
+      "bytes": 356484,
+      "sha256": "b297e80401cd8f3655ab7498a97ff81645f31cdfa54209d475ab95ac3b93a82b",
+      "triangles": 7128
+    },
+    {
+      "file": "n_011_16_STEP_默认_d8ba5737a2779887.stl",
+      "bytes": 16084,
+      "sha256": "56de7bc81d7c52b30aeec3180d7ef0dab3f9d519913cd1deaccd8d5e119781c9",
+      "triangles": 320
+    },
+    {
+      "file": "n_011_22_STEP_默认_1e74d4e9d3829f88.stl",
+      "bytes": 23084,
+      "sha256": "c11fd99696684a2a023166cba5cce0fd9ff0efa77aee971f04cd89f7a47d4f8e",
+      "triangles": 460
+    },
+    {
+      "file": "n_011_7_STEP_默认_9b4f21010a86b930.stl",
+      "bytes": 14684,
+      "sha256": "3b1754ef93391fd9e23e0bd60150007a819f7d3de9f1e896fe2f627fe7b060d2",
+      "triangles": 292
+    },
+    {
+      "file": "n_011_9_STEP_默认_3cd8b3e27f1122ea.stl",
+      "bytes": 16884,
+      "sha256": "f662254bba266ff5ff68fe312f3845749c9059b2f31e964a7167bdffa4a58636",
+      "triangles": 336
+    },
+    {
+      "file": "n_04_4_5000_2_STEP_默认_25e5e2218cd7287f.stl",
+      "bytes": 791784,
+      "sha256": "38e93a9e601ea95f275a044b20c014380baa17beec1ead5c40b2718abf94d2c2",
+      "triangles": 15834
+    },
+    {
+      "file": "n_10003_6_STEP_默认_d4c081c03b85230b.stl",
+      "bytes": 72084,
+      "sha256": "ed304870f3efc89aa2b8f28a8301093e4bbfebbc9c3a3bd82d9cc79ec9180861",
+      "triangles": 1440
+    },
+    {
+      "file": "n_10004_55_STEP_默认_d87286a3706a622f.stl",
+      "bytes": 58984,
+      "sha256": "50ccb8e515f75f777c1c1cf42cb78c01e8f2e360cdc245be3cc3c39c17c7e73a",
+      "triangles": 1178
+    },
+    {
+      "file": "n_10006_8_STEP_默认_9a9ad11b92fbfa98.stl",
+      "bytes": 9484,
+      "sha256": "9a913c173c419830adbe911240525e5d2f10175d4c4d401ed7a42a76660fa248",
+      "triangles": 188
+    },
+    {
+      "file": "n_10007_2_STEP_默认_3a8bf6c345ae37aa.stl",
+      "bytes": 76084,
+      "sha256": "f4bb2a330aa026a0a4ebffc57bc52f533b151e23c0fa2a4db1467a339b60264d",
+      "triangles": 1520
+    },
+    {
+      "file": "n_1000_16_STEP_默认_6561be4ff262631a.stl",
+      "bytes": 225684,
+      "sha256": "cf4ac323a0b3129a527c2bb82ff80d241e797fee916e57f01ed5236bfa268193",
+      "triangles": 4512
+    },
+    {
+      "file": "n_1000_7_STEP_默认_b0d661ea74de68fd.stl",
+      "bytes": 130884,
+      "sha256": "f38e6348efcfc88a9e12e9da25352196987443d2e187f336201fc7d9acac6d3a",
+      "triangles": 2616
+    },
+    {
+      "file": "n_100_10_STEP_默认_8e8a063a8c901e77.stl",
+      "bytes": 16284,
+      "sha256": "08992f5756899f6bfa67c89fe3e4b5ac9b8da8812ba8a2d62fced78410f3a5f0",
+      "triangles": 324
+    },
+    {
+      "file": "n_100_1_1_STEP_默认_a0a9f3cf151d1959.stl",
+      "bytes": 187684,
+      "sha256": "644475d32791f7e32fec958a39ec2efa53aa45964902cd1ee2dff41b5a63ccbb",
+      "triangles": 3752
+    },
+    {
+      "file": "n_10_2770996_1_STEP_默认_88c75aeab276584c.stl",
+      "bytes": 4684,
+      "sha256": "5b18ac1ffe90653d4ff0f9716996ea4dd893de119f5bc8259b87da955333c6db",
+      "triangles": 92
+    },
+    {
+      "file": "n_11110001_1_STEP_默认_25ba7b57699fe897.stl",
+      "bytes": 74484,
+      "sha256": "8c61b40a32e5046cec0d96f58bb44f38206e9888f50c972c173832aacd3fda5f",
+      "triangles": 1488
+    },
+    {
+      "file": "n_11_0001_1_1_STEP_默认_ffc21a1b810fda76.stl",
+      "bytes": 72184,
+      "sha256": "8d56f2cc5af9d385a6fdcea3ff883b32af5e65c886ebfd0a301c2d99d850b164",
+      "triangles": 1442
+    },
+    {
+      "file": "n_11_1821419_1_STEP_默认_fb0f6e7cd48f4026.stl",
+      "bytes": 71184,
+      "sha256": "79abc26542f3a8f3d017610cb24f092228e39ac026678188933a19e0886b582a",
+      "triangles": 1422
+    },
+    {
+      "file": "n_12161POM000_7_STEP_默认_3e9f17c69c4faa78.stl",
+      "bytes": 9684,
+      "sha256": "ffb54111a0a1c764daba1efc5202db97274a6270ad438f7996a4c373b74e717d",
+      "triangles": 192
+    },
+    {
+      "file": "n_12_1532744_1_STEP_默认_7db4987155f8a5c9.stl",
+      "bytes": 9884,
+      "sha256": "32429a75c0fc1227c61901f150bd0f73275da271c5e1b79f4e3033d8d48c9eeb",
+      "triangles": 196
+    },
+    {
+      "file": "n_12_17_2000_7_STEP_默认_c178770b23be559d.stl",
+      "bytes": 24084,
+      "sha256": "1fb6e1f7fccd3048f809b854dacbaa577e9c7e0c5304c4f6555610e66bb0f3a7",
+      "triangles": 480
+    },
+    {
+      "file": "n_1350001_7_STEP_默认_238e4486d21a4285.stl",
+      "bytes": 14084,
+      "sha256": "84f738354a8e29329c9876a9559cbc32b6958c4e47495125c96c9f52107838c9",
+      "triangles": 280
+    },
+    {
+      "file": "n_13_987984_1_STEP_默认_c30c25950736ca43.stl",
+      "bytes": 4684,
+      "sha256": "81b6a4af75cc9e65ffd2b156b55bd98b044cc1fcaedc56533d5a003e4c0c9062",
+      "triangles": 92
+    },
+    {
+      "file": "n_15_1_STEP_默认_86c73966cd619dc1.stl",
+      "bytes": 7684,
+      "sha256": "3948a36c51acd3d5b98b6fe4bc6f54dcd84ab0a3c37e3c5a1425fea61e251fe0",
+      "triangles": 152
+    },
+    {
+      "file": "n_17MM000_4_STEP_默认_02e76ed2794a2260.stl",
+      "bytes": 50084,
+      "sha256": "4548e0530ebe9025d5bf20ccb45bb0c44f39fa579d7e278b77139f6e1de3a496",
+      "triangles": 1000
+    },
+    {
+      "file": "n_18_26_100_4_STEP_默认_3bcf271118f48937.stl",
+      "bytes": 9684,
+      "sha256": "9d3ae516ae5e69c58f70942e4103630179a7b5c6947e572597059b9d8be7f0f8",
+      "triangles": 192
+    },
+    {
+      "file": "n_1_SOLID10001_1_1_STEP_默认_407b793622b8aae0.stl",
+      "bytes": 124584,
+      "sha256": "e276346a0e76e5b4b58ef6e27082226aceda9a6557e2a22fdf609a4ed7d96217",
+      "triangles": 2490
+    },
+    {
+      "file": "n_1_SOLID10001_1_1_STEP_默认_be99c15a33671756.stl",
+      "bytes": 536784,
+      "sha256": "863976b1aad4438cdc3286f17b948a3b9bda27761a5ce73fb384557753e0e73b",
+      "triangles": 10734
+    },
+    {
+      "file": "n_20002_5_STEP_默认_171459973dbf14da.stl",
+      "bytes": 82684,
+      "sha256": "141d4fcf0823c8bfa78702b4fd141ad4fe9cd3187402deb9fc8ac0b36b97ed1c",
+      "triangles": 1652
+    },
+    {
+      "file": "n_20005_16_STEP_默认_07c5744f79ca7218.stl",
+      "bytes": 78484,
+      "sha256": "2346f74847354ab138761a1303bc4c556ce669686b97a4a84eb94322be185ef6",
+      "triangles": 1568
+    },
+    {
+      "file": "n_20006_9_STEP_默认_a279cdb4c4c03a91.stl",
+      "bytes": 12084,
+      "sha256": "34657e5156fca116e2c0a0b8aa967d1849c2e62990519786b76ddc5020b0554b",
+      "triangles": 240
+    },
+    {
+      "file": "n_20007_2_STEP_默认_98f87a0ea598b0a7.stl",
+      "bytes": 37684,
+      "sha256": "1632d9f1845c553b0715b405f4462ed32b70642250ab918d9892eaf6adfb3478",
+      "triangles": 752
+    },
+    {
+      "file": "n_20008_2_STEP_默认_17fe2e595d37490a.stl",
+      "bytes": 16084,
+      "sha256": "e51e3ac0e05aa7a850095982280ccaee9df3e7d827b1df91536ce1aba6ef6e3e",
+      "triangles": 320
+    },
+    {
+      "file": "n_2000_7_STEP_默认_022b2cc5090756ad.stl",
+      "bytes": 233284,
+      "sha256": "92fb2933b94ec549dcd94e8bfebf12afe7f3129163457e252ccff8af4c7cb7f6",
+      "triangles": 4664
+    },
+    {
+      "file": "n_2000_9_STEP_默认_a2ab0b33dd788f24.stl",
+      "bytes": 130884,
+      "sha256": "545b549ed6bceb6290a5f1f2ccb6f00009b187efd4f269499098c9af24390af2",
+      "triangles": 2616
+    },
+    {
+      "file": "n_20010_7_STEP_默认_e5b34e18afaa023c.stl",
+      "bytes": 27284,
+      "sha256": "43cf8dfdf978884b6966622a7ffdd4010a084127ae8ba8e20ea9b847ea77f379",
+      "triangles": 544
+    },
+    {
+      "file": "n_20011_2_STEP_默认_be4bda889d903072.stl",
+      "bytes": 93184,
+      "sha256": "d5c8d305f7d33e4636f044c1d0d9b06138f0b991c935b34548c21096cbc2d444",
+      "triangles": 1862
+    },
+    {
+      "file": "n_20012_23_STEP_默认_01f4f35f8efcbce8.stl",
+      "bytes": 279884,
+      "sha256": "ff44568b11166deb359549c24e11a7f6e388311f2b38c452915254c549f58180",
+      "triangles": 5596
+    },
+    {
+      "file": "n_20061000_3_STEP_默认_4abc1ad4ff7c2d5d.stl",
+      "bytes": 16884,
+      "sha256": "288524ac541565e720b7dba75387756098cd7ab85fe5826bc0b780ac080b3b9b",
+      "triangles": 336
+    },
+    {
+      "file": "n_20062000_4_STEP_默认_5f50cc4b1e389622.stl",
+      "bytes": 14684,
+      "sha256": "6e3776f231ced91770afee9b434d1bdeb420e9b72bb2922be567a883f57d7b36",
+      "triangles": 292
+    },
+    {
+      "file": "n_200_3_STEP_默认_26f91cbc13667185.stl",
+      "bytes": 16284,
+      "sha256": "5b963b2f18fb8722a29aa178aa3dfa22ec0c3a4bf8fd499704a460497a555d8e",
+      "triangles": 324
+    },
+    {
+      "file": "n_21661030001_1_STEP_默认_599c6ed6056dea67.stl",
+      "bytes": 11084,
+      "sha256": "a7971e6a5cdb71cbf17099acbeaeb07b0f0b852375e3b1c7ba450521e51e398d",
+      "triangles": 220
+    },
+    {
+      "file": "n_2220001_27_STEP_默认_389a482cec8b5a25.stl",
+      "bytes": 55284,
+      "sha256": "f8d40e5b81f34d81cfa566323b59a0e1b174871f78a0c486eafc8e1b429950d6",
+      "triangles": 1104
+    },
+    {
+      "file": "n_250001_1_STEP_默认_5aae03d48e739263.stl",
+      "bytes": 38484,
+      "sha256": "152e0755c3e67b3f419f8df5e230885d02526504522f15021017e48f1e0046cd",
+      "triangles": 768
+    },
+    {
+      "file": "n_250002_2_STEP_默认_6cb394f1c8eab86f.stl",
+      "bytes": 101484,
+      "sha256": "602791ea0207e0852789acea8f4b38223d96e4a2ad490261a4d0b804ea497b53",
+      "triangles": 2028
+    },
+    {
+      "file": "n_25324F6705ZZ0001_1_STEP_默认_150ce0389e6d92c0.stl",
+      "bytes": 14484,
+      "sha256": "b2ac586c2e8fdb278c658953399fdba4d0a6a226f2efb8d427cc4191eea5ff48",
+      "triangles": 288
+    },
+    {
+      "file": "n_25YAW0001_3_STEP_默认_c8c8d54218b8d7a1.stl",
+      "bytes": 186684,
+      "sha256": "8a64373287653be9c76be65ef50cd772c13b3bcc390575bd6b702672aeb2e59e",
+      "triangles": 3732
+    },
+    {
+      "file": "n_2_5_230001_2_STEP_默认_f5e22e6c9f1acca2.stl",
+      "bytes": 12084,
+      "sha256": "21cd4f48e3f585780dfb80b02e1a84ba6fd9fbb56e87a69222011706ba9dd783",
+      "triangles": 240
+    },
+    {
+      "file": "n_2_6_300_4_STEP_默认_8a487a8c9ba18bd6.stl",
+      "bytes": 7684,
+      "sha256": "676bee53782e7562dcd5fb30554ea430d6716f6f83761bdfeaab5ae0f5edf797",
+      "triangles": 152
+    },
+    {
+      "file": "n_2_7_300_2_STEP_默认_7122ba8e9cffd8e3.stl",
+      "bytes": 7684,
+      "sha256": "a3a7eb80aca8b112521d974de54a756c1045387d7ca610e726378a0523c848d4",
+      "triangles": 152
+    },
+    {
+      "file": "n_2_SOLID10001_1_1_STEP_默认_14345911c896339c.stl",
+      "bytes": 45284,
+      "sha256": "6ca3576c6ea187bed5a256cd3ae3384c45aa7ac4cf8d231e496551c95e68d67b",
+      "triangles": 904
+    },
+    {
+      "file": "n_2_SOLID10001_1_1_STEP_默认_957498eab28748c3.stl",
+      "bytes": 529984,
+      "sha256": "a9ceaf61bfb2bdb4633240c790fe5be082a363e1fbf5d284a4777ec0952238ea",
+      "triangles": 10598
+    },
+    {
+      "file": "n_2_SOLID10002_1_1_STEP_默认_3e533ea80bed578c.stl",
+      "bytes": 22484,
+      "sha256": "6185f639ca533431f3ace6fa77fa65cf5e8ca90770baa3bbe8bee9fe0a127fbd",
+      "triangles": 448
+    },
+    {
+      "file": "n_3330001_4_STEP_默认_86f865591ae00578.stl",
+      "bytes": 65984,
+      "sha256": "d41b56e13e90313bc40ce20272d690ca35a53bc3d7063e9a2faf0028f52218ce",
+      "triangles": 1318
+    },
+    {
+      "file": "n_3_1_SOLID1_1383903_1_1_STEP_默认_f2150e130398f279.stl",
+      "bytes": 36284,
+      "sha256": "d1f0b51ed8266aefdd43a168d4b8d6e1e2a3c045889de013ed4f0a1c56291032",
+      "triangles": 724
+    },
+    {
+      "file": "n_3_1_STEP_默认_433f155b36e8df5d.stl",
+      "bytes": 28284,
+      "sha256": "59eec88d6bd2d9eb18101ec88f418ad53257fdc810c49c98409dfaf048c1f0fa",
+      "triangles": 564
+    },
+    {
+      "file": "n_3_5_1POM00_1_STEP_默认_bb47513d77ad4471.stl",
+      "bytes": 8884,
+      "sha256": "c29878f7ca6089d9e19bd8a10d865ff8b5f22c6350912c7e8006124eb658a002",
+      "triangles": 176
+    },
+    {
+      "file": "n_3_6_0_5_X2_5E7357AB5708_X0__1_STEP_默认_1d1d4f1e5fb2838e.stl",
+      "bytes": 9684,
+      "sha256": "e33dfb6c3987753840351e40d40c3df95fcda3876f4743e8deb33b20652b8f4e",
+      "triangles": 192
+    },
+    {
+      "file": "n_3_6_2_5_X2_8F74627F_X0__3_STEP_默认_eb12a4a6047aad7f.stl",
+      "bytes": 8484,
+      "sha256": "6a98f74a23ff68c56f1d21752bd8eb3a40fe84764c5be7697bd7f12b649e96af",
+      "triangles": 168
+    },
+    {
+      "file": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "bytes": 8084,
+      "sha256": "1737080ba780aa3c0bb44d6d514ececc673fa32f483dc86299e9674e42a0a51c",
+      "triangles": 160
+    },
+    {
+      "file": "n_3X6X200_1_1_STEP_默认_5de459584263e067.stl",
+      "bytes": 8484,
+      "sha256": "e701bbead265a93be84e561538b5413f58fc4716939abb48915ae61b80b36a26",
+      "triangles": 168
+    },
+    {
+      "file": "n_3X8X400_1_1_STEP_默认_2160c6748e0c6442.stl",
+      "bytes": 8084,
+      "sha256": "767464e2bc0736c2a1b83e60307ea8df81533ff9a7dc93e70429f5abe5e07736",
+      "triangles": 160
+    },
+    {
+      "file": "n_40001_29_STEP_默认_64539a37a2862938.stl",
+      "bytes": 98684,
+      "sha256": "319349645ce8ab5d14d8f56b58aceaa810394506d98c9212d13893dc28cbdee6",
+      "triangles": 1972
+    },
+    {
+      "file": "n_4088200001_11_STEP_默认_786509debb2408e7.stl",
+      "bytes": 11084,
+      "sha256": "6c19d0981f66c9bade6ea05b7fed02a96c644b3f9f03027436261d9735e3fe8e",
+      "triangles": 220
+    },
+    {
+      "file": "n_43100002_30_STEP_默认_cad7b41b95c04f81.stl",
+      "bytes": 120684,
+      "sha256": "36f57cf75451d5aabdbb95bc4976f29a83c00e300a4a2e67f92a9cb042e61f6e",
+      "triangles": 2412
+    },
+    {
+      "file": "n_4310000_33_STEP_默认_b7b37f65be9b87d2.stl",
+      "bytes": 94584,
+      "sha256": "59e4d83b4ca35c3c47fa47e3a15b95e94997369b7630fa5ab4b1f601f80b8497",
+      "triangles": 1890
+    },
+    {
+      "file": "n_4310_X2_7535673A5B9A5B50_X0__1_STEP_默认_38ff76bc10cbd984.stl",
+      "bytes": 46784,
+      "sha256": "bfe8981ea13d203f8046705fa6cf0bfc5465589bb11818aa8b1d557f11a7d722",
+      "triangles": 934
+    },
+    {
+      "file": "n_4310_X2_7535673A8F6C5B50_X0__3_STEP_默认_4d811cefc0eee310.stl",
+      "bytes": 31784,
+      "sha256": "0174fa4ac95ac3b7b65209d3f5b4511909d44b073bbd76bb6d850cecae0cf08b",
+      "triangles": 634
+    },
+    {
+      "file": "n_4440001_4_STEP_默认_c10f3f061cd9389a.stl",
+      "bytes": 58984,
+      "sha256": "4701d5fe029053f1dbd7ea0402fb23706a0a87c3470b94f218979d2d1cdb7089",
+      "triangles": 1178
+    },
+    {
+      "file": "n_450001_4_STEP_默认_c95e8129eca22947.stl",
+      "bytes": 18084,
+      "sha256": "e99314f584e44fac79c6bab461a277b0a80af19daa62c53d15255e3447aba317",
+      "triangles": 360
+    },
+    {
+      "file": "n_4_1_SOLID1_1099394_1_1_STEP_默认_22285994fba8539d.stl",
+      "bytes": 4684,
+      "sha256": "b544140c503f0148c4e80ea3d36ffdab09c85ff5b75ba42f1515c337e233c859",
+      "triangles": 92
+    },
+    {
+      "file": "n_4_1_SOLID2_2519136_1_1_STEP_默认_d37a925180822ad5.stl",
+      "bytes": 4684,
+      "sha256": "705a656dd629c1a14e7b28f0a32762a160478c60a62998251a50b60d2d971cb1",
+      "triangles": 92
+    },
+    {
+      "file": "n_4_1_SOLID3_140486_1_1_STEP_默认_4037e87935f3ccca.stl",
+      "bytes": 4684,
+      "sha256": "9cf3c066168ddf46971b42e576ce51642be9ef7cc1c8ad5d75d44dd69f93a097",
+      "triangles": 92
+    },
+    {
+      "file": "n_4_1_STEP_默认_99e271b3657c4e16.stl",
+      "bytes": 7684,
+      "sha256": "12a79a4822bd032cbf1a9b48c6303d01414a095adea76c128e4f38f5f20ff621",
+      "triangles": 152
+    },
+    {
+      "file": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "bytes": 8884,
+      "sha256": "6501d2a744501f7b473fb95b21987d1f1bb0b1f2ea99a17279d1f22100ce892c",
+      "triangles": 176
+    },
+    {
+      "file": "n_50A00_4_STEP_默认_aae77b4812b5076d.stl",
+      "bytes": 9284,
+      "sha256": "59188a21b8a834a61e0924d34aa17168759d8b63cd75f1d10148032fc8548bb0",
+      "triangles": 184
+    },
+    {
+      "file": "n_5_SOLID10001_1_1_STEP_默认_8a416da9cb25c851.stl",
+      "bytes": 358584,
+      "sha256": "22ea59a82e2601422c3f445f9738e7c489931df993a9e6b6cceedcb75a43c765",
+      "triangles": 7170
+    },
+    {
+      "file": "n_60200001_2_STEP_默认_054f17da016a8acf.stl",
+      "bytes": 90484,
+      "sha256": "8007165dc32b121d597f822db610cfc95448a528ff7e0fb1f60383cfdf9f2e7e",
+      "triangles": 1808
+    },
+    {
+      "file": "n_60200002_4_STEP_默认_87c9650cf645f839.stl",
+      "bytes": 191084,
+      "sha256": "d405ebf42414effec27b31cb1ff51e9246b88f628cdf10d244307bb7899428be",
+      "triangles": 3820
+    },
+    {
+      "file": "n_60200003_14_STEP_默认_826cb9cdc59c8f86.stl",
+      "bytes": 213884,
+      "sha256": "2e1106cda8b27a339b18c4490a9e8f6a30794726589349fcd9dbf4b5d1552dd1",
+      "triangles": 4276
+    },
+    {
+      "file": "n_60200004_11_STEP_默认_ca25a8bb2effa8e3.stl",
+      "bytes": 19084,
+      "sha256": "2a65e48a7eb966a48c80dbddedfe8bfff77fb2ad329f1a1d5c44216a7ec0b3f4",
+      "triangles": 380
+    },
+    {
+      "file": "n_6020000_26_STEP_默认_2674f241c6a7fa15.stl",
+      "bytes": 49484,
+      "sha256": "2160f0a658468b6985dd6452c2163c1d6977e387175211c88175f3dd2e73607b",
+      "triangles": 988
+    },
+    {
+      "file": "n_610100001_3_STEP_默认_18c3b196fa58d3cb.stl",
+      "bytes": 21284,
+      "sha256": "55f3ba76e123f0bc1931d6acb6d3f780caab328285e146dffc30eb6f37bff68b",
+      "triangles": 424
+    },
+    {
+      "file": "n_610150001_2_STEP_默认_10ca949378977ba4.stl",
+      "bytes": 9684,
+      "sha256": "0e071e14bce65f037b059474819c2e1ce879f6bb76bc93f020c3b331e0fcfe46",
+      "triangles": 192
+    },
+    {
+      "file": "n_61030001_14_STEP_默认_54a36cfc06157102.stl",
+      "bytes": 13284,
+      "sha256": "95166f3b69d22f73d0142149196992a78cd808c4c9c89457ad7d5e1917cd14d7",
+      "triangles": 264
+    },
+    {
+      "file": "n_61205POM000_2_STEP_默认_cec29c2d8a713a3f.stl",
+      "bytes": 9684,
+      "sha256": "0257c6c9705b55e3ad8f05925eb2391b05add504e8bb7e7663d898f9cc03cfc3",
+      "triangles": 192
+    },
+    {
+      "file": "n_612120001_4_STEP_默认_49fa7a716bba39dd.stl",
+      "bytes": 9684,
+      "sha256": "210f644fb4866ccdc7802320c85beecefe0d51a8edace9bf4081c838ccd7ba1f",
+      "triangles": 192
+    },
+    {
+      "file": "n_6121POM0002_8_STEP_默认_23b213aee2b1b5f9.stl",
+      "bytes": 9684,
+      "sha256": "11db990d605fdbe52c36e67906b056f848f321c2497d541d9fa7c5fda336a737",
+      "triangles": 192
+    },
+    {
+      "file": "n_6121POM000_7_STEP_默认_04f1f6e5d0c8d39f.stl",
+      "bytes": 9684,
+      "sha256": "cc81868c15b8c68b47be84d2299ec756de2c4a3af71d545aa66bba83e74c7fbf",
+      "triangles": 192
+    },
+    {
+      "file": "n_612450001_5_STEP_默认_b0279f21a22949a2.stl",
+      "bytes": 8484,
+      "sha256": "342e8aca1b6389926cbfa107b440857ac61cfd9b57d253d1b18dca750fb76cca",
+      "triangles": 168
+    },
+    {
+      "file": "n_6124MF126ZZP60001_5_STEP_默认_a87bf80d5ce484d4.stl",
+      "bytes": 12484,
+      "sha256": "161434aac7eacdd67d2c12987cbd095a2c40cdec6f7bc1c8aaa4be73aa1d5358",
+      "triangles": 248
+    },
+    {
+      "file": "n_62050001_3_STEP_默认_b9edfe4c37fc4629.stl",
+      "bytes": 9884,
+      "sha256": "bf5871b015aa42084e06e09c51c00fc2b137ae6025fda570b6d2f431833d8281",
+      "triangles": 196
+    },
+    {
+      "file": "n_62250001_3_STEP_默认_ecea5576869249c3.stl",
+      "bytes": 9484,
+      "sha256": "be2caaf64592e941d3da9970aa51f204d5690b781a258043ef08677a813dc7f0",
+      "triangles": 188
+    },
+    {
+      "file": "n_6_1_STEP_默认_afa68ea7aa41450c.stl",
+      "bytes": 3284,
+      "sha256": "0b050e41c9bb002c99759d9b0b0303eca004a76b6a72b0be117c36dcb1be844d",
+      "triangles": 64
+    },
+    {
+      "file": "n_6_SOLID10001_1_1_STEP_默认_740e03454c346e49.stl",
+      "bytes": 360984,
+      "sha256": "b3a08bd9fda24fc8a2a7dc5c9eac37207f4914020fa2252e893951b0cbfab96a",
+      "triangles": 7218
+    },
+    {
+      "file": "n_7_1797417_1_STEP_默认_992a75a187d6fcbd.stl",
+      "bytes": 72284,
+      "sha256": "9a83be7a30fd896263c6a590a89e14ff4c319f396c025248469edcd46be031ff",
+      "triangles": 1444
+    },
+    {
+      "file": "n_8_12_05POM00_3_STEP_默认_508d6ec3ee1ace14.stl",
+      "bytes": 9684,
+      "sha256": "0a6155dad02a99f8ba247f64f4810849b8cf1f14c3453ff11b6f7405634af544",
+      "triangles": 192
+    },
+    {
+      "file": "n_8_19_22_60001_17_STEP_默认_f43070bddb6bb885.stl",
+      "bytes": 12484,
+      "sha256": "0ca2c0d4c78b4b384b3cb108e5ca3c4bd6eed04426b707da9556f18d6912fb74",
+      "triangles": 248
+    },
+    {
+      "file": "n_8_1_STEP_默认_f877500c12b6b714.stl",
+      "bytes": 9884,
+      "sha256": "666f08884f4c004546d867d70424852d5e2cc91f0e110a6d2b76cfadaab7708c",
+      "triangles": 196
+    },
+    {
+      "file": "n_9_103107_1_STEP_默认_f7fdf4a5397ec9a8.stl",
+      "bytes": 172084,
+      "sha256": "81a3f29f06aa1419d4eb4de551e9f39cf7619adfaca4671f5a8e8dfc380854ce",
+      "triangles": 3440
+    },
+    {
+      "file": "NONE_1027675_1_STEP_默认_9ad32c0183fe4214.stl",
+      "bytes": 211884,
+      "sha256": "e47fcef0f6b92350ce9b02aeded97fd0f4c7756925e76a2f5097efdbd2646e0b",
+      "triangles": 4236
+    },
+    {
+      "file": "NONE_1056107_1_1_STEP_默认_96b29da827a8bb28.stl",
+      "bytes": 288184,
+      "sha256": "05ae5c1e7d5ef22c48654d90e6856f0b342e70da0451ea8c3cbd90af988b3da2",
+      "triangles": 5762
+    },
+    {
+      "file": "NONE_1084969_1_1_STEP_默认_ad7b74de2afeac68.stl",
+      "bytes": 16084,
+      "sha256": "d45ca03dd64e1ad4400638218de11d11f879de378fb39bcaf075d2fb2c06e532",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_1090669_1_STEP_默认_9efcf5abd095cde2.stl",
+      "bytes": 72684,
+      "sha256": "d6cf79189dcf9ca5802e9927b90d54cdde9418eca5b9cf4de4b4532768a1b7df",
+      "triangles": 1452
+    },
+    {
+      "file": "NONE_1146586_1_1_STEP_默认_d3dff004a8ae587a.stl",
+      "bytes": 12284,
+      "sha256": "cde320ece0c983ba11db7f9a6c49f3dc01e10b5b64f753d67e7bc0d89c1c7556",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_1163232_1_STEP_默认_00a84ee1e86fe270.stl",
+      "bytes": 80684,
+      "sha256": "372ec55d9fc813105bb125a45a55e76a30bb7b7463807f31d9d3656b0b165760",
+      "triangles": 1612
+    },
+    {
+      "file": "NONE_1238758_1_1_STEP_默认_0cf316f8abf5c2e4.stl",
+      "bytes": 36984,
+      "sha256": "e58b896bd44fc57bd8b461bdddc8bf0bc18af4c2e63f5f64893706b7243b209a",
+      "triangles": 738
+    },
+    {
+      "file": "NONE_1249241_1_STEP_默认_69d05c7f9c61c98c.stl",
+      "bytes": 83484,
+      "sha256": "ea969cf06bb4ec79d6d7bab0fcf9c179a154378615230d08672fc7851da3902f",
+      "triangles": 1668
+    },
+    {
+      "file": "NONE_1280901_1_STEP_默认_68872584ffce7167.stl",
+      "bytes": 684,
+      "sha256": "5b9cf1b0329057ba11e77e1db4bc81c3114a3f2ed18290dfbeccac358eceaa0b",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_130167_1_1_STEP_默认_055c6f5841b3c93f.stl",
+      "bytes": 4284,
+      "sha256": "6735deded265e8b1a1a952a15db02868acd5fb79c1ba8d0d58e7340baf1eac43",
+      "triangles": 84
+    },
+    {
+      "file": "NONE_1393534_1_1_STEP_默认_e2a65cdf94b27b15.stl",
+      "bytes": 146684,
+      "sha256": "5bd8caa1d6b30448a4cec525b794ca03df2835a6f6adef7bfea0ec75cb9e2740",
+      "triangles": 2932
+    },
+    {
+      "file": "NONE_1449199_1_STEP_默认_093ba48d0e9429c3.stl",
+      "bytes": 8484,
+      "sha256": "6b904a3fb38e1690a8936fbaab0df30bdb9b580f95432bd07571bbce93d736f6",
+      "triangles": 168
+    },
+    {
+      "file": "NONE_1521440_1_STEP_默认_0ce56f84bd5588ee.stl",
+      "bytes": 3084,
+      "sha256": "df65c00577dabe1eddfd8cc829cde407f349fe3f4f693485bd56a36f48d4cddc",
+      "triangles": 60
+    },
+    {
+      "file": "NONE_157772_1_STEP_默认_e0fe65376f3bd0e0.stl",
+      "bytes": 6684,
+      "sha256": "31874e9df1f024a0b1357cf33d6dd4e2c4bc45a390936a5bbad97d5b46ec6454",
+      "triangles": 132
+    },
+    {
+      "file": "NONE_1618434_1_1_STEP_默认_643476526e8f433e.stl",
+      "bytes": 12284,
+      "sha256": "518f7f4318bf7cec7d31e5fc76341aa09582bf0d5fbb81d56219914e392202aa",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_1620769_1_STEP_默认_b0b8679dab1f0ee5.stl",
+      "bytes": 81684,
+      "sha256": "a294d842e646943c5ca8342693bde8867e61cce112b0d26c95428b83230c29de",
+      "triangles": 1632
+    },
+    {
+      "file": "NONE_1625381_1_STEP_默认_cb88c440e81678d3.stl",
+      "bytes": 82784,
+      "sha256": "9a2d0762c7eb8d69a697574c6ea48d2b182c53e2e2022cd265efb0c34c692bfa",
+      "triangles": 1654
+    },
+    {
+      "file": "NONE_1632817_1_1_STEP_默认_77e4b4b73121ae5d.stl",
+      "bytes": 36984,
+      "sha256": "e7cd47ee65a44fdeb92f97179d74d3362ba1a45f0c2214a92b4eff8f0a95aa7f",
+      "triangles": 738
+    },
+    {
+      "file": "NONE_1634417_1_STEP_默认_e7be67cafd163877.stl",
+      "bytes": 6684,
+      "sha256": "e404bbc48992a31d4ee1cd06dea6c5c2b07036b759e3a1a916a5af802e8a4b23",
+      "triangles": 132
+    },
+    {
+      "file": "NONE_1643514_1_STEP_默认_a36ba5b683ccb004.stl",
+      "bytes": 684,
+      "sha256": "e7af815a9939491507fd98405c911bb6652c266b2bc30810b0c67851b730c64a",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_1829658_1_STEP_默认_798033d7ea3192da.stl",
+      "bytes": 5284,
+      "sha256": "c6f154da6d004d63f7df98026ef77eed2af7ec5ed00d7f722dc0919d2073e496",
+      "triangles": 104
+    },
+    {
+      "file": "NONE_1874118_1_STEP_默认_8f412fa82c2811d8.stl",
+      "bytes": 684,
+      "sha256": "8f5ea0aafa00a9bedf747895fd55f890973ea9899871b07b52fed897fd2953ca",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_1896711_1_STEP_默认_cf0a1127153dca7b.stl",
+      "bytes": 546884,
+      "sha256": "e4db41bd615ce573050a3efe9799836c52c1672732c2fe842ee2937cb40e9980",
+      "triangles": 10936
+    },
+    {
+      "file": "NONE_1904029_1_1_STEP_默认_5092523b4bfa252f.stl",
+      "bytes": 16084,
+      "sha256": "b2f23ce9d803ad0622b2d5f933f3d2d21ec4002d354e65cb7d09909bd899789c",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_198559_1_STEP_默认_79e0a62f597d0695.stl",
+      "bytes": 684,
+      "sha256": "7d0eb098386f7926171b2fb1de857739119cb83f0a360ba6b6becc861b6c9f93",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_1997378_1_STEP_默认_41ce22f5bb1386ca.stl",
+      "bytes": 112084,
+      "sha256": "fb3f869fdcf7259847dafd3706bf19f68bf932ad7c38eb411ef2a4d7fa12e9df",
+      "triangles": 2240
+    },
+    {
+      "file": "NONE_2014993_1_STEP_默认_b87eaf2d0792cef1.stl",
+      "bytes": 684,
+      "sha256": "6387e938689b47c9c748b71714bc6f1c71ce96c75e3e39a588471ee7786802d2",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_2033071_1_STEP_默认_1a5a8e65e45b4564.stl",
+      "bytes": 643684,
+      "sha256": "a9ab28e1b1f535e28fb003f5832589ea2eb57d6ff703851ea6aa1d570bf482bb",
+      "triangles": 12872
+    },
+    {
+      "file": "NONE_2056024_1_1_STEP_默认_49156e53a4b1b94d.stl",
+      "bytes": 16084,
+      "sha256": "2fa912c03d6ae44e6c1bc6c91c67a785bb7ecda323ac707a7cb6382113fe3cc6",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_218328_1_1_STEP_默认_cb4c48ce120bc5cf.stl",
+      "bytes": 4284,
+      "sha256": "ab9158abbbff9f5b40bd3d4777bdb18c0c0051ff8a05fb7346ed76bc70064f02",
+      "triangles": 84
+    },
+    {
+      "file": "NONE_2218353_1_STEP_默认_3b7cd9493b6f8476.stl",
+      "bytes": 267484,
+      "sha256": "7eeaf44941dd9864340f88165d86411545524be8686edef3091dd6c70e4e4534",
+      "triangles": 5348
+    },
+    {
+      "file": "NONE_2278862_1_1_STEP_默认_f752f97db45f666a.stl",
+      "bytes": 24284,
+      "sha256": "4d006754721cbf6d0735c8b3873d12c5dca6ba8cb4480a8faeab23dc1fbc06eb",
+      "triangles": 484
+    },
+    {
+      "file": "NONE_2364238_1_STEP_默认_129d99ebf901478f.stl",
+      "bytes": 34284,
+      "sha256": "5c5fdfcb357140dc829ea59fe2702dc7306ba5a823f8cc601d1036f8d91f1333",
+      "triangles": 684
+    },
+    {
+      "file": "NONE_2413407_1_1_STEP_默认_87499c3551d0fbab.stl",
+      "bytes": 16084,
+      "sha256": "0a25db3e781606e4eb6177b3733da2a9ab7a3c13d429527c34331af04c9a6ee8",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_2514371_1_STEP_默认_f93e2251e181f9c7.stl",
+      "bytes": 14684,
+      "sha256": "2df4f27d626306062310ebdbb69cb41f58bf19ce6f4ae8464b677177d0412a85",
+      "triangles": 292
+    },
+    {
+      "file": "NONE_257276_1_STEP_默认_784208bc61c5bed5.stl",
+      "bytes": 684,
+      "sha256": "cec090182b28c080f4184492d011893b5e902df89f14281d9c59fa008d8757d5",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_2649081_1_STEP_默认_f8f52c3173a42637.stl",
+      "bytes": 51084,
+      "sha256": "377cdd9192274e87a23ce43f55eb2e66e6b20921a14fa43446e8129e5f6a267a",
+      "triangles": 1020
+    },
+    {
+      "file": "NONE_2808406_1_1_STEP_默认_cec7c9385d1b4bad.stl",
+      "bytes": 16084,
+      "sha256": "709994db1a292a5aa9422c04a18b9b47394c23f69cf5986f8c4dc8c0c30a0d39",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_2837220_1_1_STEP_默认_425d7b2f940a6ecc.stl",
+      "bytes": 16084,
+      "sha256": "b5f074b0b9c65af92430e822390089cf739006a7dddddd32cfb9961c8585fbab",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_469651_1_STEP_默认_ad744ca10518ca10.stl",
+      "bytes": 684,
+      "sha256": "835d0fb811e39fd62f636c3c490c777a2aed3aa406cac9f40b400d652c43da7f",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_478657_1_1_STEP_默认_cafd0fc3f3bfb4c6.stl",
+      "bytes": 12284,
+      "sha256": "6574d707b0aa9d2da319c8453d42779e229b266b004112cec48ee057738bbfe8",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_496921_1_1_STEP_默认_61a7432e96da8abd.stl",
+      "bytes": 12284,
+      "sha256": "4231da676b471c339f1f6baab128c0c5ad6ee7fac2ac3269775d3234a76ae0c5",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_529225_1_STEP_默认_7d767ed995a2992b.stl",
+      "bytes": 161484,
+      "sha256": "659ab3483023a121cf03a7be079c5d929c813fbce7c7f39a993deacabf0d728b",
+      "triangles": 3228
+    },
+    {
+      "file": "NONE_543593_1_1_STEP_默认_2fa870f1ec6661be.stl",
+      "bytes": 12284,
+      "sha256": "dc444447e6feb80bc03dd738f0666d147dc1e7a2aa954b179fad6c240bdc2b5f",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_651450_1_1_STEP_默认_438f90eb1464d0bf.stl",
+      "bytes": 12284,
+      "sha256": "d0cf6a219c29a8705ffbf9b25fd7fa6fff7c9bba4cc5130d57a427f364a215da",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_665852_1_1_STEP_默认_9a288084a7977a83.stl",
+      "bytes": 16084,
+      "sha256": "86dc45b49bcf87c2011c480f9947abe5ca1eeb34edc864be2a323146e5645bc1",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_712931_1_1_STEP_默认_87d58fc6c340b984.stl",
+      "bytes": 16884,
+      "sha256": "e26ccf82400785088dde58b884af4b200233225438772c2d763c70d9b9f997c8",
+      "triangles": 336
+    },
+    {
+      "file": "NONE_82169_1_1_STEP_默认_27cfb939ab833bd0.stl",
+      "bytes": 12284,
+      "sha256": "97ebfaa3f604d3c9be5710ee490e996c99aec4cb17e5895be9eced0ceb3998d7",
+      "triangles": 244
+    },
+    {
+      "file": "NONE_864028_1_1_STEP_默认_cadbb30cff027197.stl",
+      "bytes": 16084,
+      "sha256": "9fad779e1d93aa703f452b3aaa32a7f28566e8cec3186fbb026205cf5ce99414",
+      "triangles": 320
+    },
+    {
+      "file": "NONE_869464_1_STEP_默认_4ecce1ff05963758.stl",
+      "bytes": 6684,
+      "sha256": "cbafa906e683fbe466aee15714794d978842d5177efc3ff2b1e3f8c5fbc02835",
+      "triangles": 132
+    },
+    {
+      "file": "NONE_8716_1_STEP_默认_e6dc6e959f4860a8.stl",
+      "bytes": 684,
+      "sha256": "cfd3d35a09ef86620254b24be4ea46a07968711e76557b1dd9e2aeb2f3c57ef3",
+      "triangles": 12
+    },
+    {
+      "file": "NONE_940017_1_1_STEP_默认_2d5d9e7fd26638cd.stl",
+      "bytes": 16084,
+      "sha256": "6eb68d73670c20e2b458d28d617bf634ce1c2e3a43f20dc64e9252ecbc254e7c",
+      "triangles": 320
+    },
+    {
+      "file": "NUC0001_9_STEP_默认_d49c830466b3622e.stl",
+      "bytes": 44884,
+      "sha256": "73bac1b1fd78f26baa4986603d348042d3ebbe0216baa3cd7e7959e78684ccef",
+      "triangles": 896
+    },
+    {
+      "file": "NUC_7_STEP_默认_5c8fcf61bda658c4.stl",
+      "bytes": 332384,
+      "sha256": "5fb5a9c52696dd92717c2315860c37111d7fd2a50841508061afd1e97bdc457c",
+      "triangles": 6646
+    },
+    {
+      "file": "PHX_16_203_STP_1_SOLID1_1_1_STEP_默认_6da6077ab6bacfcc.stl",
+      "bytes": 224084,
+      "sha256": "b8a03add6316a3e39cfbe55c907aef06d50b162318c0defaf8b92cab2157f8ab",
+      "triangles": 4480
+    },
+    {
+      "file": "PHX_16_301_STP_1_SOLID1_1_1_STEP_默认_65ae7851ad223596.stl",
+      "bytes": 230484,
+      "sha256": "1aee9b9c7a9b57a6b9dd64233899b947f729b3bf47d92347769308a8a0f6e982",
+      "triangles": 4608
+    },
+    {
+      "file": "PHX_16_308_STP_1_SOLID1_1_1_STEP_默认_f5c0296be331b00a.stl",
+      "bytes": 162084,
+      "sha256": "634a3eff9eeb193a1f5b2e087650115e4b4a2f5c0b1ef8020e1d835e8521d5ca",
+      "triangles": 3240
+    },
+    {
+      "file": "PHX_16_501_STP_1_SOLID1_1_1_STEP_默认_58a13143f4492125.stl",
+      "bytes": 12684,
+      "sha256": "ce82a1a73c461be5a3fecaba09999c594e508eabb2052da78dbd0e4e500b3f2b",
+      "triangles": 252
+    },
+    {
+      "file": "PHX_16_501_STP_2_SOLID1_1_1_STEP_默认_2fb6655140cdb7d8.stl",
+      "bytes": 11284,
+      "sha256": "213077b9ccd9f0636a07a056169e8b0d14bddfaae78642c6c1c969a11b931cd6",
+      "triangles": 224
+    },
+    {
+      "file": "PHX_8_101_STP_1_SOLID1_1_1_STEP_默认_0a43bee035e57630.stl",
+      "bytes": 50084,
+      "sha256": "db27e052bfad63dc00a82d0c4b50c28a1573a382ad677a46131beaa06705705b",
+      "triangles": 1000
+    },
+    {
+      "file": "PHX_8_102_STP_1_SOLID1_1_1_STEP_默认_4bef41bfe845272a.stl",
+      "bytes": 14484,
+      "sha256": "32fe59819d2dde41bab9e194fdf6b86010c1da81376a708ce5b435b7318f8c65",
+      "triangles": 288
+    },
+    {
+      "file": "PHX_8_108_STP_1_SOLID1_1_1_STEP_默认_5365a301a8668337.stl",
+      "bytes": 12884,
+      "sha256": "6ca807b0e057792ecf76cfac6b0f4213569fe9940364953ba023e7633687e1f2",
+      "triangles": 256
+    },
+    {
+      "file": "PHX_8_109_STP_1_SOLID1_1_1_STEP_默认_fa38c342bd27ae1c.stl",
+      "bytes": 28284,
+      "sha256": "b171ace483d9cbad4724511d483fffc020c83805d94019400cdbe22f5f65d913",
+      "triangles": 564
+    },
+    {
+      "file": "PHX_8_201_STP_1_SOLID1_1_1_STEP_默认_9f94633b332e95fa.stl",
+      "bytes": 57684,
+      "sha256": "bb5ce9a1d49c1bf5fae6e7dc68283036e7dae50cdc2312f8a4e3d7812f6db563",
+      "triangles": 1152
+    },
+    {
+      "file": "PHX_8_202_STP_1_SOLID1_1_1_STEP_默认_3a8cb0e8a0cd96ec.stl",
+      "bytes": 32084,
+      "sha256": "0c17741723ba142563475757508fdeec3a604afa461b01694ad4abfc4f1b8381",
+      "triangles": 640
+    },
+    {
+      "file": "PHX_8_401_STP_1_SOLID1_1_1_STEP_默认_a8153e4be7edf8b9.stl",
+      "bytes": 18484,
+      "sha256": "dc1b614e68f96d58a0b4db9dfcef8a80423f922cbc2369d47781d19be1b21038",
+      "triangles": 368
+    },
+    {
+      "file": "PHX_8_403_STP_1_SOLID1_1_1_STEP_默认_1a97776467a9afb9.stl",
+      "bytes": 46284,
+      "sha256": "227f5ac01b1e66928a83366819fda6fa7c55531880679553c3a3fbee29d5781b",
+      "triangles": 924
+    },
+    {
+      "file": "PHX_8_G1_STP_1_SOLID1_1_1_STEP_默认_98dac79b059a38bb.stl",
+      "bytes": 32084,
+      "sha256": "0d755bf2c5d0ea13eab47726dbc6224d45cbcd34357e3fc9dcaac348e21d4926",
+      "triangles": 640
+    },
+    {
+      "file": "PHX_8_G9_STP_1_SOLID1_1_1_STEP_默认_a6e6b602ce9a8eb1.stl",
+      "bytes": 22084,
+      "sha256": "3a693e32aad28ea2c222039745435e332af85e16a057ddcbad341d0ba3a90551",
+      "triangles": 440
+    },
+    {
+      "file": "PHX_8_XM_STP_1_SOLID1_1_1_STEP_默认_d07335478acb92d6.stl",
+      "bytes": 4684,
+      "sha256": "f8cf52256ba19997f9329f675ee5f6152110d4253c0f5e303bc1d5fb44d29f9e",
+      "triangles": 92
+    },
+    {
+      "file": "PITCH0001_18_STEP_默认_02b6a3e38a275e31.stl",
+      "bytes": 47684,
+      "sha256": "e568d075fe1d64847309bb3283b90ee3947f4177cfe415857027594ed6fb9a50",
+      "triangles": 952
+    },
+    {
+      "file": "PITCH0002_77_STEP_默认_3b7d0a39c9a8d8b2.stl",
+      "bytes": 110284,
+      "sha256": "35d4b0b7c65cf752e1a3315b38e8c75d9f6c6f78abff03a3244509674642ce8c",
+      "triangles": 2204
+    },
+    {
+      "file": "PITCH0003_37_STEP_默认_a29b5d184af0ff51.stl",
+      "bytes": 97684,
+      "sha256": "51a999541518b73f40bed658d64230d31f42fee45dba697f3b1b5fcc643f85fc",
+      "triangles": 1952
+    },
+    {
+      "file": "PITCH10001_45_STEP_默认_8fddc57c6be9832d.stl",
+      "bytes": 10084,
+      "sha256": "950dc8416e47f68556db85ee16834ba2d5a45affabe76223b980625579402ef4",
+      "triangles": 200
+    },
+    {
+      "file": "PITCH100_37_STEP_默认_1636ebc546a00124.stl",
+      "bytes": 28884,
+      "sha256": "e3a1d73e51aed7889bdc82f7b02c43c37eb9078ffcef7c7c4a60543880b1bc7e",
+      "triangles": 576
+    },
+    {
+      "file": "PITCH200_8_STEP_默认_ebb1b5e84289152c.stl",
+      "bytes": 28884,
+      "sha256": "5315a411f0ac0c038dab94316c55f07760a94d566dfd4b6bfa4a326583a75882",
+      "triangles": 576
+    },
+    {
+      "file": "PITCH96000001_6_STEP_默认_4ee08931fc760a35.stl",
+      "bytes": 18084,
+      "sha256": "ab053401796a951239e212c9d102ab184f7b05124ed79b682a1219f5ea3cd551",
+      "triangles": 360
+    },
+    {
+      "file": "PITCHCNC0001_22_STEP_默认_bfd2ea676fde0494.stl",
+      "bytes": 27084,
+      "sha256": "c6d61619f900090b263bd6bd090dfed3be10e93c715bb1d0e62e2cb619128374",
+      "triangles": 540
+    },
+    {
+      "file": "POM06000_1_STEP_默认_654e33d30aa46673.stl",
+      "bytes": 9684,
+      "sha256": "d866a7a02db5e08487a2981a4cca0ba8e7fbe0847e8cbf67c36788616eaaa6a3",
+      "triangles": 192
+    },
+    {
+      "file": "PRT0001_10_STEP_默认_27a6795d52289713.stl",
+      "bytes": 12684,
+      "sha256": "980b76980404f2667958944d1d8b640d1f7cc9cb0aadcf27ad86a25c7ff50abc",
+      "triangles": 252
+    },
+    {
+      "file": "PRT0007_3_STEP_默认_8835bbba740d442a.stl",
+      "bytes": 9684,
+      "sha256": "4a51923c53014693cf5488cbba55526dd39faa559062ec3125db47589e7528da",
+      "triangles": 192
+    },
+    {
+      "file": "PRT0015_1_STEP_默认_7fa2df0115e9034c.stl",
+      "bytes": 22484,
+      "sha256": "46aaeac31c4e9cc6dbdcce0cee3098da10c09ed175e95e019c7035ff1615d97c",
+      "triangles": 448
+    },
+    {
+      "file": "PRT0016_2_STEP_默认_cba32b8a840b670a.stl",
+      "bytes": 22484,
+      "sha256": "071cae33a9f041dab320f11ab19ea9ec3de9a4b5e7866f37202f2313b228a74b",
+      "triangles": 448
+    },
+    {
+      "file": "PRT0027_1_STEP_默认_d7133b8dcbb002a4.stl",
+      "bytes": 12084,
+      "sha256": "21c95230d76a6c007ec85a649f705f5ab8fe847dbfa68db2c5c37d07516bc4fb",
+      "triangles": 240
+    },
+    {
+      "file": "PRT0029_1_STEP_默认_7a72286e7613782d.stl",
+      "bytes": 74484,
+      "sha256": "c1b6b9b1ea5443530beadc41e5d64b7c0fd964e96752d747b3c4103f889ff74f",
+      "triangles": 1488
+    },
+    {
+      "file": "PRT0030_1_STEP_默认_7072f527320578d5.stl",
+      "bytes": 49284,
+      "sha256": "8c8bc893753c4d2a6a1f1d933bd4f0a5810f862ae966c4901d557d0f2a876504",
+      "triangles": 984
+    },
+    {
+      "file": "PRT0032_1_STEP_默认_a22054d202610a87.stl",
+      "bytes": 78484,
+      "sha256": "b8afc583a7eae4c9bcfd41bdacc6e6b67ab18e7ad7f9b93e7e64d5761f9ff505",
+      "triangles": 1568
+    },
+    {
+      "file": "PRT0033_3_STEP_默认_83e52b60cc226d87.stl",
+      "bytes": 100484,
+      "sha256": "f3b20a141db85dfc769cfa94343174d98bc219440b6700dfa2c30883498a8e9f",
+      "triangles": 2008
+    },
+    {
+      "file": "PRT0034_1_STEP_默认_c93672d7c9b09a46.stl",
+      "bytes": 72084,
+      "sha256": "1c5a160d21a0e959a57d6115f2ad1ec3ec116dc3e023177d48ba74892177e5de",
+      "triangles": 1440
+    },
+    {
+      "file": "PRT0035_1_STEP_默认_b52078fcd08411d9.stl",
+      "bytes": 98684,
+      "sha256": "14ed303cfcd2092b0f42fd23faeca1b9d6612395a2cb68fec2248b3549a9e455",
+      "triangles": 1972
+    },
+    {
+      "file": "PRT0036_3_STEP_默认_4867014e38fc7334.stl",
+      "bytes": 14084,
+      "sha256": "a8f60a47d2ad0c0d9a6c479f638179f145c20fbe90046043a8831d4bf6135780",
+      "triangles": 280
+    },
+    {
+      "file": "PRT0037_3_STEP_默认_ad3a30da64b1d713.stl",
+      "bytes": 14084,
+      "sha256": "17cab056e8740e4231ddbad1209ea5d55a1f3f4edfe88692803a3cc14ccb9866",
+      "triangles": 280
+    },
+    {
+      "file": "PRT0038_1_STEP_默认_049ae97720020e16.stl",
+      "bytes": 9484,
+      "sha256": "d5acb4edcad5ecb726ddca740b155b55785013e44f3a60c392c5dc2a09b48328",
+      "triangles": 188
+    },
+    {
+      "file": "PRT0039_1_STEP_默认_17db463fd39fff99.stl",
+      "bytes": 27284,
+      "sha256": "6810946c26edd28cdce2ec8ad4e8c7e11c5d2ee52f8fceb2c264270ae95d8527",
+      "triangles": 544
+    },
+    {
+      "file": "PRT0040_1_STEP_默认_0633a46a0540dd98.stl",
+      "bytes": 7684,
+      "sha256": "f704de8c3be6fcfbdb1898657ca7c0e6ae7d6b0688a70011470b5011524a180c",
+      "triangles": 152
+    },
+    {
+      "file": "PRT0041_1_STEP_默认_d11745d7c7ec0f63.stl",
+      "bytes": 33684,
+      "sha256": "9090a8b568bc1018b16af717bd2b9b4dd7984117e7d384797fb30f15cc1d5be0",
+      "triangles": 672
+    },
+    {
+      "file": "PRT0047_3_STEP_默认_4d8adddda9e491fe.stl",
+      "bytes": 11084,
+      "sha256": "80a454b1b458c9236cf70590872d5580ca91c7b67391fcd82de59265b839c871",
+      "triangles": 220
+    },
+    {
+      "file": "PRT0051_4_STEP_默认_2ec949b9096678e7.stl",
+      "bytes": 23884,
+      "sha256": "38b4baec305c8c667cafba58bec0421df3e75d027365326290b54637d15a63f9",
+      "triangles": 476
+    },
+    {
+      "file": "PRT0057_1_STEP_默认_1d13a0ebd3b9abdd.stl",
+      "bytes": 12884,
+      "sha256": "de7cce044c106beae92fad8c0ea56c4a7b1e80bfeb3cf761f221017b638746b1",
+      "triangles": 256
+    },
+    {
+      "file": "PRT0059_3_STEP_默认_2167ace842756db7.stl",
+      "bytes": 12084,
+      "sha256": "cac5b530195588166559ab4011a64ffb8e91021146ce9c8f31b7d1cc795d886e",
+      "triangles": 240
+    },
+    {
+      "file": "PRT0060_3_STEP_默认_097313534c8ebf5e.stl",
+      "bytes": 56784,
+      "sha256": "01449f269730af7e8a18a427df3c5c131722087d58fd14ccae82cba99f840513",
+      "triangles": 1134
+    },
+    {
+      "file": "PRT0061_1_STEP_默认_813078ab3afde190.stl",
+      "bytes": 7284,
+      "sha256": "6bdcc792c134f1ad2edf04b30260a9acfd4bc60689e49ff7bbc67f067bb04582",
+      "triangles": 144
+    },
+    {
+      "file": "PRT0062_2_STEP_默认_a1e51de9021289d0.stl",
+      "bytes": 796584,
+      "sha256": "96c7c6574cd50883a3f51f14fb0fd30372ad06a1c01872d95bc83d02c03c4ae0",
+      "triangles": 15930
+    },
+    {
+      "file": "PRT0063_7_STEP_默认_05333426fe468c8d.stl",
+      "bytes": 34684,
+      "sha256": "ea7f8444e9c3ef147c6061e1396da9ecaef16ec9ae25fce344fbfbe31c1b04c8",
+      "triangles": 692
+    },
+    {
+      "file": "PRT0064_2_STEP_默认_a560ffaf0feb5631.stl",
+      "bytes": 7684,
+      "sha256": "25ca5921b7cd3246508d4de07cb5f5caae88db2781cac20e794b8b541a6de41f",
+      "triangles": 152
+    },
+    {
+      "file": "PRT0065_2_STEP_默认_deb33fd078c1633a.stl",
+      "bytes": 13684,
+      "sha256": "0d48b05584fca6b1b151d112d5bb18c2fafe63e7ddb0b200be020dd177f6993c",
+      "triangles": 272
+    },
+    {
+      "file": "PRT0067_2_STEP_默认_13adbe09a52912bd.stl",
+      "bytes": 22884,
+      "sha256": "947b7a0d212b0b002347fa7f0776be1c2002286b294d489fc7f80ba1bbca6970",
+      "triangles": 456
+    },
+    {
+      "file": "PRT0068_1_STEP_默认_1acfa69eb101bc8e.stl",
+      "bytes": 22884,
+      "sha256": "947b7a0d212b0b002347fa7f0776be1c2002286b294d489fc7f80ba1bbca6970",
+      "triangles": 456
+    },
+    {
+      "file": "PRT0069_2_STEP_默认_763af6225f668c1a.stl",
+      "bytes": 12684,
+      "sha256": "980b76980404f2667958944d1d8b640d1f7cc9cb0aadcf27ad86a25c7ff50abc",
+      "triangles": 252
+    },
+    {
+      "file": "PRT0070_1_STEP_默认_cbe22323bf6c06d9.stl",
+      "bytes": 12684,
+      "sha256": "ee0d1d9bce84ed36dc998daa34617552f2cf0a994db9195b0dfe92e117d976da",
+      "triangles": 252
+    },
+    {
+      "file": "PRT0071_1_STEP_默认_0b1497e0e096b844.stl",
+      "bytes": 10084,
+      "sha256": "4f73a64362b02f6d139012a99a796814a1a0c7ba0e05508cd4043b8e5590c659",
+      "triangles": 200
+    },
+    {
+      "file": "PRT0073_1_STEP_默认_83296f8eee0bf99f.stl",
+      "bytes": 22884,
+      "sha256": "947b7a0d212b0b002347fa7f0776be1c2002286b294d489fc7f80ba1bbca6970",
+      "triangles": 456
+    },
+    {
+      "file": "PRT0074_1_STEP_默认_0211ee0afe05edca.stl",
+      "bytes": 7684,
+      "sha256": "a040c3890f76f6f120075d6a76d0f7b8c773f9079294f9c051094949bd7a606e",
+      "triangles": 152
+    },
+    {
+      "file": "PU620350_180001_10_STEP_默认_52b7643d962c4295.stl",
+      "bytes": 7684,
+      "sha256": "7e1bd7f5fd8ff4233f45a0cd79272efbc02176b6e6500a5ef3ea5a4a428cac6d",
+      "triangles": 152
+    },
+    {
+      "file": "RM25_QI_Q_24_X2_54E851757535673_STEP_默认_ff0160b41dd5d699.stl",
+      "bytes": 32684,
+      "sha256": "cb932e48d9b1bb476b21b39db065998654c1016bcf0eaf6c27f256a2fbc71490",
+      "triangles": 652
+    },
+    {
+      "file": "RM25_QI_Q__X2_63A8529B8F74627FF_STEP_默认_942c9e328d804ba8.stl",
+      "bytes": 259084,
+      "sha256": "0d9b05fb3c4517ebbee4b1654cbc1bee735c02a99300d389feb9cd52564d26fa",
+      "triangles": 5180
+    },
+    {
+      "file": "ROBOMASTER_M2006_P0001_1_STEP_默认_e9f6cb8345967d08.stl",
+      "bytes": 1236584,
+      "sha256": "59a84f32bf7e43f5287b74176e6537862be21001c9e6a1e69b286fdce2f96b29",
+      "triangles": 24730
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F46_57459_STEP_默认_b9a9034ac0224e99.stl",
+      "bytes": 154284,
+      "sha256": "e363600451438acfc4481961d687d5f7c2dbea6cf56d00ecd3072ed58aeeb48e",
+      "triangles": 3084
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_148742_STEP_默认_48210ad363119e78.stl",
+      "bytes": 758284,
+      "sha256": "bcdacd0d417597b262c7e1dac88f14f6318c0ef42cf9321102365118befe65cf",
+      "triangles": 15164
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_230248_STEP_默认_d30e580ed2c8ed62.stl",
+      "bytes": 204584,
+      "sha256": "0e758c1fd2817ac937e3304c9a42137030da92b45c883cd5a7acbe68ef8f9ad9",
+      "triangles": 4090
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_288828_STEP_默认_cb87fc7aa9caa5ac.stl",
+      "bytes": 9684,
+      "sha256": "970c9123ba31875d222ccde896dbc599f616b1fe15ef59bf7b7e322ac513dec2",
+      "triangles": 192
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_769791_STEP_默认_f46fe04f8eba064e.stl",
+      "bytes": 9684,
+      "sha256": "2ebc60a2dba3b62b5446219fc1b2dacae72d4848285c7472e8dcbac35549fc87",
+      "triangles": 192
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_824285_STEP_默认_4ac166362f08b3d5.stl",
+      "bytes": 763384,
+      "sha256": "d0b4ea042cb5ba84ee385be28b3689f7780fe2c63743c6744a1d4ee4ff901b2c",
+      "triangles": 15266
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F4_886681_STEP_默认_03dab6d0b7ae798a.stl",
+      "bytes": 4684,
+      "sha256": "307c21d3a94233c2f09ea9538c1e1f133abebb9ba4e978fa60f94b9b3c448ab6",
+      "triangles": 92
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1008711_STEP_默认_2bda8ee23696dc88.stl",
+      "bytes": 760384,
+      "sha256": "20340063535e85f5d8babba48b89ab6e544326f7ce8e7c01d68083f42aa816e9",
+      "triangles": 15206
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1017734_STEP_默认_f590f0f42a9d6d34.stl",
+      "bytes": 4684,
+      "sha256": "80d451ce1cfe98841bb9fc90e181865a76cea349ce7d2f78879659343fffb9e0",
+      "triangles": 92
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1334975_STEP_默认_d57f0d6bdab31485.stl",
+      "bytes": 9684,
+      "sha256": "1afcaa4034e8831f2766cf6418ec19202dea9f45216180eacd37e23cbfcff2de",
+      "triangles": 192
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1652599_STEP_默认_17889bdcfd618f5b.stl",
+      "bytes": 35984,
+      "sha256": "8a4b2cfb5b472d6d00d614499896c2fe006cc3ae54bfda2892ca8c4cb55a50c9",
+      "triangles": 718
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1738473_STEP_默认_3edb38f281597592.stl",
+      "bytes": 134484,
+      "sha256": "6e4e44348b377b5f975dff90cb16d180bd11f22252ba671c0b7555f4789d668d",
+      "triangles": 2688
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1770941_STEP_默认_5da731565f730bd7.stl",
+      "bytes": 22684,
+      "sha256": "e04625d57b91f0a2c3be81bd11046cbdf32115b4e33bdabc4aff597d68fc2468",
+      "triangles": 452
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1819782_STEP_默认_aa1056c6f3e2f204.stl",
+      "bytes": 9684,
+      "sha256": "ce3d9677d297541575b89e0460386a5b3340bec33348a964e780757a0232975b",
+      "triangles": 192
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1843272_STEP_默认_e5c37fdc8e4136c3.stl",
+      "bytes": 4684,
+      "sha256": "752bbe7b481150ab9882ac2aa5064690be51ca0a19bd62aad6a2bf46ae2ff2dc",
+      "triangles": 92
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_1974348_STEP_默认_ea26f152bbba65f2.stl",
+      "bytes": 84484,
+      "sha256": "c791bf38e241bfa1dfe08c77b82a5862d1c612d65345bc282b2422f9b088d194",
+      "triangles": 1688
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_2119044_STEP_默认_3ef3e093c1954465.stl",
+      "bytes": 122384,
+      "sha256": "2b8487471ed1a39a1c3182c02b45f3f7bea18b91df12d4cf38859740072e4f17",
+      "triangles": 2446
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_2146026_STEP_默认_2f1c685b2ca9d42f.stl",
+      "bytes": 761284,
+      "sha256": "f8339d00689740442976c7f8e1b318551a1d94994614ab574bd5783067c7e0de",
+      "triangles": 15224
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_2477262_STEP_默认_7d402c5013c6bb0f.stl",
+      "bytes": 9684,
+      "sha256": "0ba8962d1c0dbcd0c8fca819addb13af4b5c56eea1ec65a13af34cc3ca6c0be1",
+      "triangles": 192
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_2617472_STEP_默认_6de5aedb5ea95b3a.stl",
+      "bytes": 134484,
+      "sha256": "e1092d017208ed8fd564f7833bb15b3d538b0c33434d90f99daf12386d741a07",
+      "triangles": 2688
+    },
+    {
+      "file": "ROBOMASTER_M3508_X2_76F_2703496_STEP_默认_9cb18b94191b1648.stl",
+      "bytes": 36484,
+      "sha256": "53a3d47b6d7eab7755af9a67e703bcca3ce908da614928721fd682bb7d9cb480",
+      "triangles": 728
+    },
+    {
+      "file": "V20002_1_1_STEP_默认_090b0b55ea5c50da.stl",
+      "bytes": 183084,
+      "sha256": "ebfc4c702b16aa5071aa425e12a3a39be0016b91d7f47be824f485e324b8cf73",
+      "triangles": 3660
+    },
+    {
+      "file": "V20003_1_1_STEP_默认_cfd92461c22bf2b9.stl",
+      "bytes": 124284,
+      "sha256": "03cc2a57c53cef76d42d83333cb6af5f7b403f3e9ebc163d5a8b99433a5b12ed",
+      "triangles": 2484
+    },
+    {
+      "file": "X2_5185516D89D2676F593487BA681_STEP_默认_d41fb0de21e65943.stl",
+      "bytes": 20084,
+      "sha256": "120a6dcf7c5d56a8719ffab656cf21fc0deda67937fb05f36855aa20cd6f3b81",
+      "triangles": 400
+    },
+    {
+      "file": "X2_52079664_X0___X2_62_13204_1_STEP_默认_31b838b10dd7c82f.stl",
+      "bytes": 126684,
+      "sha256": "fa140806856b491e63eaa2a210e55748b707afe7cd1da9082f3e9e3a267b5715",
+      "triangles": 2532
+    },
+    {
+      "file": "X2_52079664_X0___X2_62_2689880_STEP_默认_06a383e0374e7411.stl",
+      "bytes": 20284,
+      "sha256": "f1a132fd60b03d3fe64788f2e600e2e432b13f4410921716e229b4aa62835c75",
+      "triangles": 404
+    },
+    {
+      "file": "X2_52079664_X0___X2_62C_270827_STEP_默认_adc17bbd57c7e0b5.stl",
+      "bytes": 21884,
+      "sha256": "5b5118a92ef3ae5fe6ce57f2b841656dd34d0cebbd9c22e2984c1b72b6176512",
+      "triangles": 436
+    },
+    {
+      "file": "X2_534A5706593487BA6813_X0_M3__STEP_默认_aa807eed850c37cb.stl",
+      "bytes": 40884,
+      "sha256": "61aba4de201ada0764fb35826a1d4918a901bc687ed8aac79ef1f67c65fcbbed",
+      "triangles": 816
+    },
+    {
+      "file": "X2_656370ED7247_X0__1_STEP_默认_a84b72ead3fad359.stl",
+      "bytes": 43484,
+      "sha256": "328fe26c1d46af670073efad26263c23df7cf08af26d046a8efa0292bd160f3d",
+      "triangles": 868
+    },
+    {
+      "file": "X2_6DF1573359275B66_X0_R_160_1_STEP_默认_04207dd29fc50736.stl",
+      "bytes": 6284,
+      "sha256": "f63fcb94ec187c3a6a5b66ba1d58bb7a088f3eed0d25fd7e53f223c08b8e1003",
+      "triangles": 124
+    },
+    {
+      "file": "X2_6DF1573359275B66_X0_R_603_1_STEP_默认_a0935c1a03d04055.stl",
+      "bytes": 1213784,
+      "sha256": "41b07a331e01f20ae5cc578912afae01d623fbe58acbc93d4ce17ce670d1794b",
+      "triangles": 24274
+    },
+    {
+      "file": "X2_7D2B5916706F677F_X0__1_STEP_默认_9df6a5d522b79161.stl",
+      "bytes": 9584,
+      "sha256": "e3c2c996519678ffecc60b9ebdfc967d311a9d39a0dd2525aa4c28b39f840ffe",
+      "triangles": 190
+    },
+    {
+      "file": "X2_87BA6813_X0_M3_20_1_STEP_默认_c40e20ddebb0222a.stl",
+      "bytes": 35084,
+      "sha256": "e8d74328ba39e2a53bcd07ae7a71b823fb6ba44d12fec3627c312bd8720ae2c7",
+      "triangles": 700
+    },
+    {
+      "file": "X2_87BA6813_X0_M3_8_1_STEP_默认_bf6d94a50de91e2f.stl",
+      "bytes": 39084,
+      "sha256": "993f293b9188e197318127a29a073201be42aa678a69b9ff22455eb4b1f42601",
+      "triangles": 780
+    },
+    {
+      "file": "X2_87BA6813_X0_M4_10_1_STEP_默认_a595dd25b35ec063.stl",
+      "bytes": 39084,
+      "sha256": "4fc30c87cc50e97791ff50516e5fa9988eefda92393a95e5057297a5b8b65e66",
+      "triangles": 780
+    },
+    {
+      "file": "YAW0004_16_STEP_默认_3f38e5de911dd87d.stl",
+      "bytes": 39084,
+      "sha256": "e07e89aa4e179ac5d65b80f364597099b26ed40023a0e8a0c2162259d8c81733",
+      "triangles": 780
+    },
+    {
+      "file": "YAW000_116_STEP_默认_8ff4434e72112e64.stl",
+      "bytes": 327784,
+      "sha256": "7af70014b628faa0e4e2c6960e6af6860c5fc5ce0b2317e8d62004663cb52441",
+      "triangles": 6554
+    },
+    {
+      "file": "YAW2000_53_STEP_默认_29c05adb75737fe3.stl",
+      "bytes": 194284,
+      "sha256": "2263ef1a93bb4032dab7f233c3bfecbc4d8599d1730eed1a1c81e077eb72203c",
+      "triangles": 3884
+    },
+    {
+      "file": "YRJ00_156_STEP_默认_005423c20c9026e3.stl",
+      "bytes": 208384,
+      "sha256": "5e9f113a5847f4cd6e6841f7acfd28ac88b2d9839908be7d410d2b75215b529b",
+      "triangles": 4166
+    },
+    {
+      "file": "下支撑_STEP_默认_ba2a61f4969b72d1.stl",
+      "bytes": 12884,
+      "sha256": "04ad91e77ca308a68c003cfbcc7f016682f249d0849f8bff38740e789a84fc2a",
+      "triangles": 256
+    },
+    {
+      "file": "装甲板固定1_STEP_默认_ff7fef92a3970ba7.stl",
+      "bytes": 107684,
+      "sha256": "b52b36310d00743c39df8c63770261d99fcdf2d2c38abe3443015b41fc05b601",
+      "triangles": 2152
+    },
+    {
+      "file": "装甲板固定2_STEP_默认_b6296e865186c020.stl",
+      "bytes": 106084,
+      "sha256": "4f4b23768ccfc6c4f6e5d84dc8378bfdf954c038f3a723ef7d3b05d4f231c2d1",
+      "triangles": 2120
+    },
+    {
+      "file": "装甲板固定3_1_STEP_默认_9dbe06912661d505.stl",
+      "bytes": 28484,
+      "sha256": "05594997d49df3038fe7b569c3dcb297d1fab71ccdac455393c8f1f18d835c06",
+      "triangles": 568
+    },
+    {
+      "file": "装甲板固定4_STEP_默认_c29a205091ad9dac.stl",
+      "bytes": 23884,
+      "sha256": "bb91cbae279469c00dbe2fdecbe3c91fccd8067a6ffae1dc459d481b5e093a08",
+      "triangles": 476
+    },
+    {
+      "file": "转接件40_15_20_STEP_默认_f7345a96fa5a8929.stl",
+      "bytes": 11084,
+      "sha256": "1e3758708fba0dfec41b4822ab60b46f59080a1a7ce9f038b0b73dee4c14ed5b",
+      "triangles": 220
+    }
+  ]
+}

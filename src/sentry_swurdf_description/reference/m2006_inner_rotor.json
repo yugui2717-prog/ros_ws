@@ -1,0 +1,352 @@
+{
+  "input_joint": "sentry_motor_M2006_1_frame_joint",
+  "rotating_link": "sentry_motor_M2006_1_frame",
+  "fixed_link": "sentry_feed_link",
+  "intent": "M2006 drives the inner feed rotor; 0058_61 outer/bottom shell stays fixed",
+  "fixed_shell_source_index": 21,
+  "moved_visual_count": 53,
+  "moved_collision_count": 53,
+  "feed_remaining_visual_count": 161,
+  "groups": {
+    "central_rotor_hub": [
+      18
+    ],
+    "output_coupling_and_key": [
+      20,
+      22,
+      92
+    ],
+    "seven_station_bearings": [
+      17,
+      23,
+      25,
+      28,
+      29,
+      31,
+      39,
+      40,
+      41,
+      45,
+      55,
+      58,
+      64,
+      68,
+      69,
+      70,
+      71,
+      80,
+      81,
+      89,
+      91
+    ],
+    "seven_station_pom_spacers": [
+      26,
+      30,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      42,
+      43,
+      49,
+      50,
+      51,
+      52,
+      56,
+      57,
+      61,
+      74,
+      75,
+      77,
+      79
+    ],
+    "seven_station_radial_shafts": [
+      44,
+      59,
+      73,
+      82,
+      83,
+      84,
+      85
+    ]
+  },
+  "axis_in_feed": [
+    2.220446049250313e-16,
+    -1.0,
+    5.551115123125783e-17
+  ],
+  "axis_origin_in_feed_m": [
+    0.03150016294896402,
+    0.013994790588409994,
+    0.08299993672697104
+  ],
+  "moved": [
+    {
+      "source_feed_visual_index": 17,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 18,
+      "mesh": "n_00_28_STEP_默认_07b5c2274fa5e692.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/00_28.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 20,
+      "mesh": "n_20062000_4_STEP_默认_5f50cc4b1e389622.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/20062000_4.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 22,
+      "mesh": "n_20061000_3_STEP_默认_4abc1ad4ff7c2d5d.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/20061000_3.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 23,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-5"
+    },
+    {
+      "source_feed_visual_index": 25,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-6"
+    },
+    {
+      "source_feed_visual_index": 26,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-7"
+    },
+    {
+      "source_feed_visual_index": 28,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-4"
+    },
+    {
+      "source_feed_visual_index": 29,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-3"
+    },
+    {
+      "source_feed_visual_index": 30,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 31,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-2"
+    },
+    {
+      "source_feed_visual_index": 32,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-2"
+    },
+    {
+      "source_feed_visual_index": 34,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-3"
+    },
+    {
+      "source_feed_visual_index": 35,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-4"
+    },
+    {
+      "source_feed_visual_index": 36,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-5"
+    },
+    {
+      "source_feed_visual_index": 37,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-6"
+    },
+    {
+      "source_feed_visual_index": 38,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-8"
+    },
+    {
+      "source_feed_visual_index": 39,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-10"
+    },
+    {
+      "source_feed_visual_index": 40,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-8"
+    },
+    {
+      "source_feed_visual_index": 41,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-7"
+    },
+    {
+      "source_feed_visual_index": 42,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-9"
+    },
+    {
+      "source_feed_visual_index": 43,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-10"
+    },
+    {
+      "source_feed_visual_index": 44,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-1"
+    },
+    {
+      "source_feed_visual_index": 45,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-9"
+    },
+    {
+      "source_feed_visual_index": 49,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-12"
+    },
+    {
+      "source_feed_visual_index": 50,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-13"
+    },
+    {
+      "source_feed_visual_index": 51,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-15"
+    },
+    {
+      "source_feed_visual_index": 52,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-16"
+    },
+    {
+      "source_feed_visual_index": 55,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-13"
+    },
+    {
+      "source_feed_visual_index": 56,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-11"
+    },
+    {
+      "source_feed_visual_index": 57,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-14"
+    },
+    {
+      "source_feed_visual_index": 58,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-11"
+    },
+    {
+      "source_feed_visual_index": 59,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-2"
+    },
+    {
+      "source_feed_visual_index": 61,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-17"
+    },
+    {
+      "source_feed_visual_index": 64,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-12"
+    },
+    {
+      "source_feed_visual_index": 68,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-14"
+    },
+    {
+      "source_feed_visual_index": 69,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-15"
+    },
+    {
+      "source_feed_visual_index": 70,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-18"
+    },
+    {
+      "source_feed_visual_index": 71,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-19"
+    },
+    {
+      "source_feed_visual_index": 73,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-3"
+    },
+    {
+      "source_feed_visual_index": 74,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-21"
+    },
+    {
+      "source_feed_visual_index": 75,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-19"
+    },
+    {
+      "source_feed_visual_index": 77,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-18"
+    },
+    {
+      "source_feed_visual_index": 79,
+      "mesh": "n_4_6_1POM00_3_STEP_默认_1d3a2b5c48955719.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/4-6-1POM00_3.STEP-20"
+    },
+    {
+      "source_feed_visual_index": 80,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-16"
+    },
+    {
+      "source_feed_visual_index": 81,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-17"
+    },
+    {
+      "source_feed_visual_index": 82,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-4"
+    },
+    {
+      "source_feed_visual_index": 83,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-7"
+    },
+    {
+      "source_feed_visual_index": 84,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-6"
+    },
+    {
+      "source_feed_visual_index": 85,
+      "mesh": "GB_X2_FF0F_X0_T_70_1_2008__X2_5_STEP_默认_82216cd5801467ed.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/GB_X2_FF0F_X0_T_70_1-2008__X2_5.STEP-5"
+    },
+    {
+      "source_feed_visual_index": 89,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-21"
+    },
+    {
+      "source_feed_visual_index": 91,
+      "mesh": "n_3_8_300_11_STEP_默认_6f372fa958ab4a6f.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/3-8-300_11.STEP-20"
+    },
+    {
+      "source_feed_visual_index": 92,
+      "mesh": "M40001_4_STEP_默认_dcedbabf37285614.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/005_ASM_306_ASM.STEP-1/0057_ASM_55_ASM.STEP-1/M40001_4.STEP-1"
+    }
+  ]
+}

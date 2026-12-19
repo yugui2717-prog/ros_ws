@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Save one MID360 snapshot. Fall back to a 2-D save for slam_toolbox."""
+
+import argparse
+from datetime import datetime
+from pathlib import Path
+import subprocess
+import sys
+
+from nav2_msgs.srv import SaveMap
+import rclpy
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', nargs='?', type=Path,
+                        default=Path('maps') / datetime.now().strftime('mid360_%Y%m%d_%H%M%S'))
+    directory = parser.parse_args().directory.expanduser().absolute()
+    if directory.exists() or directory.is_symlink():
+        parser.error(f'Please choose a new directory. Already exists: {directory}')
+    directory.parent.mkdir(parents=True, exist_ok=True)
+    prefix = str(directory / 'map')
+    # PGM 205 denotes unknown. A threshold of 0.25 reloads that color as free.
+    request = SaveMap.Request(map_topic='/map', map_url=prefix, image_format='pgm',
+                              map_mode='trinary', free_thresh=0.19, occupied_thresh=0.65)
+    rclpy.init(args=[])
+    node = rclpy.create_node('save_mid360_map')
+    try:
+        client = node.create_client(SaveMap, '/mid360_grid/save_map')
+        paired = client.wait_for_service(timeout_sec=2.0)
+        if node.count_publishers('/map') > 1:
+            sys.exit('Multiple /map publishers. Stop conflicting mapping sessions first.')
+        if paired:
+            result = client.call_async(request)
+            rclpy.spin_until_future_complete(node, result, timeout_sec=15.0)
+            if not result.done() or not result.result().result:
+                sys.exit('Snapshot failed. Check mid360_grid output and the destination folder.')
+    finally:
+        node.destroy_node()
+        rclpy.try_shutdown()
+
+    if not paired:
+        print('No MID360 snapshot service. Saving only the 2-D occupancy grid.', flush=True)
+        directory.mkdir()
+        subprocess.run([
+            'ros2', 'run', 'nav2_map_server', 'map_saver_cli', '-t', '/map', '-f', prefix,
+            '--fmt', 'pgm', '--mode', 'trinary', '--free', '0.19', '--occ', '0.65',
+            '--ros-args', '-p', 'save_map_timeout:=5.0', '-p', 'map_subscribe_transient_local:=true',
+        ], check=True)
+    for extension in (['yaml', 'pgm', 'pcd'] if paired else ['yaml', 'pgm']):
+        path = directory / f'map.{extension}'
+        if not path.is_file() or not path.stat().st_size:
+            sys.exit(f'Missing or empty output: {path}')
+        print(f'Saved {path}')
+
+
+if __name__ == '__main__':
+    main()

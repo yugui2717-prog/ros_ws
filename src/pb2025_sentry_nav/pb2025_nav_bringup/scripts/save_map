@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: Apache-2.0
+"""Save a stopped robot's PB terrain SLAM grid and Point-LIO localization prior."""
+
+import argparse
+from datetime import datetime
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import time
+
+from map_msgs.srv import GetPointMap
+from nav2_msgs.srv import SaveMap
+import numpy as np
+import rclpy
+from sensor_msgs_py.point_cloud2 import read_points_numpy
+from tf2_ros import Buffer, TransformException, TransformListener
+
+
+def call(node, name, service, request):
+    client = node.create_client(service, name)
+    if not client.wait_for_service(timeout_sec=5.0):
+        raise RuntimeError(f'{name} unavailable. Start real-robot SLAM and wait for /map.')
+    future = client.call_async(request)
+    rclpy.spin_until_future_complete(node, future, timeout_sec=15.0)
+    if not future.done():
+        raise RuntimeError(f'{name} timed out')
+    return future.result()
+
+
+def get_prior(node):
+    buffer = Buffer()
+    listener = TransformListener(buffer, node)
+    cloud = call(node, 'point_lio/get_point_map', GetPointMap, GetPointMap.Request()).map
+    if not cloud.width or cloud.header.frame_id != 'camera_init':
+        raise RuntimeError('Point-LIO map not initialized or unexpected frame')
+    deadline = time.monotonic() + 3.0
+    while True:
+        try:
+            tf = buffer.lookup_transform('map', 'camera_init', rclpy.time.Time()).transform
+            break
+        except TransformException:
+            if time.monotonic() >= deadline:
+                raise RuntimeError('Missing map -> odom -> camera_init transform')
+            rclpy.spin_once(node, timeout_sec=0.1)
+
+    # In PB mapping mode map == odom, and loam_interface only raises the
+    # gravity-aligned Point-LIO world by the IMU height. Reject other setups.
+    q, t = tf.rotation, tf.translation
+    if not np.allclose([q.x, q.y, q.z, abs(q.w), t.x, t.y], [0, 0, 0, 1, 0, 0]):
+        raise RuntimeError('Expected aligned map and Point-LIO frames')
+    xyz = read_points_numpy(cloud, field_names=['x', 'y', 'z'])
+    xyz[:, 2] += t.z
+    if not np.isfinite(xyz).all():
+        raise RuntimeError('Non-finite Point-LIO coordinates')
+    return xyz
+
+
+def write_pcd(path, xyz):
+    with path.open('xb') as stream:
+        stream.write((
+            '# .PCD v0.7 - Point Cloud Data file format\n'
+            'VERSION 0.7\nFIELDS x y z\nSIZE 4 4 4\nTYPE F F F\nCOUNT 1 1 1\n'
+            f'WIDTH {len(xyz)}\nHEIGHT 1\nVIEWPOINT 0 0 0 1 0 0 0\n'
+            f'POINTS {len(xyz)}\nDATA binary\n'
+        ).encode('ascii'))
+        np.asarray(xyz, dtype='<f4').tofile(stream)
+
+
+def save(node, directory):
+    xyz = get_prior(node)
+    # DDS may discover the endpoint before the owning ROS node's name.
+    deadline = time.monotonic() + 4.0
+    while True:
+        publishers = node.get_publishers_info_by_topic('map')
+        if len(publishers) > 1 or (publishers and publishers[0].node_name == 'slam_toolbox'):
+            break
+        if time.monotonic() >= deadline:
+            break
+        rclpy.spin_once(node, timeout_sec=0.1)
+    if len(publishers) != 1 or publishers[0].node_name != 'slam_toolbox':
+        raise RuntimeError('Expected slam_toolbox as the only map publisher')
+    directory.parent.mkdir(parents=True, exist_ok=True)
+    # Stage the set together. Nav2 writes the relative image name map.pgm.
+    with TemporaryDirectory(dir=directory.parent, prefix='.pb_map_') as tmp:
+        stage = Path(tmp)
+        write_pcd(stage / 'map.pcd', xyz)
+        request = SaveMap.Request(
+            map_topic='map', map_url=str(stage / 'map'), image_format='pgm',
+            map_mode='trinary', free_thresh=0.19, occupied_thresh=0.65)
+        if not call(node, 'map_saver/save_map', SaveMap, request).result:
+            raise RuntimeError('Nav2 could not save the occupancy grid')
+        for suffix in ('yaml', 'pgm', 'pcd'):
+            if not (stage / f'map.{suffix}').stat().st_size:
+                raise RuntimeError(f'Empty map.{suffix}')
+        if directory.exists() or directory.is_symlink():
+            raise FileExistsError(directory)
+        stage.rename(directory)
+    print(f'Saved {directory} (map.yaml, map.pgm, map.pcd, {len(xyz)} XYZ points)')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', nargs='?', type=Path,
+                        default=Path('maps') / datetime.now().strftime('pb_%Y%m%d_%H%M%S'))
+    parser.add_argument('--namespace', default='')
+    args = parser.parse_args()
+    directory = args.directory.expanduser().absolute()
+    if directory.exists() or directory.is_symlink():
+        parser.error(f'Choose a new directory. Already exists: {directory}')
+    rclpy.init(args=[])
+    node = rclpy.create_node('save_pb_map', namespace=args.namespace)
+    try:
+        save(node, directory)
+    except (RuntimeError, OSError) as error:
+        raise SystemExit(f'Could not save map set. {error}') from error
+    finally:
+        node.destroy_node()
+        rclpy.try_shutdown()
+
+
+if __name__ == '__main__':
+    main()

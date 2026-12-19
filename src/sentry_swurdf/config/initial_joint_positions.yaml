@@ -1,0 +1,12 @@
+/**:
+  ros__parameters:
+    zeros:
+      'sentry_motor_GM6020_1_frame_joint': 1.3877787807814457E-17
+      'sentry_motor_GM6020_2_frame_joint': 6.1629758220391561E-33
+      'sentry_motor_M2006_1_frame_joint': 5.9347298410998742E-67
+      'sentry_motor_M350800_1_frame_joint': 9.4955677457597987E-66
+      'sentry_motor_M350800_2_frame_joint': 0
+      'sentry_motor_M3508_1_frame_joint': 1.2325951644078307E-32
+      'sentry_motor_M3508_2_frame_joint': 2.7755575615628914E-17
+      'sentry_motor_M3508_3_frame_joint': 2.7755575615628926E-17
+      'sentry_motor_M3508_4_frame_joint': 5.5511151231257827E-17

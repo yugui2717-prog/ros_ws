@@ -1,0 +1,25 @@
+/**:
+  ros__parameters:
+    # "auto" scans /sys/class/tty/ttyACM* for the USB VID/PID below, so the
+    # board is found on any miniPC USB port and under any ttyACM index.
+    # Set an explicit device path (e.g. /dev/ttyACM0 or a /dev/serial/by-id/...
+    # symlink) to disable auto discovery.
+    port: "auto"
+    usb_vid: "0483"          # STMicroelectronics
+    usb_pid: "5740"          # STM32 Virtual COM Port (CDC ACM)
+    usb_serial: ""           # optional USB serial number filter for multiple boards
+    reconnect_interval_ms: 500
+    link_timeout_ms: 2000    # no valid frame for this long -> close and rediscover
+    baud: 115200
+    cmd_vel_topic: "/cmd_vel"
+    status_topic: "navigation_serial/status"
+    time_offset_topic: "navigation_serial/time_offset_ms"
+    publish_rate_hz: 50.0
+    io_rate_hz: 100.0
+    vel_timeout_ms: 300
+    time_sync_period_ms: 1000
+    enable_time_sync: true
+    spin_flag: false
+    closed_loop_flag: false
+    max_linear_speed: 3.0
+    max_angular_speed: 6.0

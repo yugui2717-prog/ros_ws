@@ -1,0 +1,198 @@
+[
+  {
+    "motor": "M3508_1",
+    "link": "sentry_wheel_M3508_1_link",
+    "joint": "base_to_wheel_M3508_1_joint",
+    "visual_count": 231,
+    "collision_count": 231,
+    "center_in_base_m": [
+      0.33169286228,
+      -0.190808074457,
+      0.694644344904
+    ],
+    "axis_in_base": [
+      -0.707167889222,
+      -0.0,
+      -0.70704566787
+    ],
+    "component_root_index": 73,
+    "axial_offset_from_component_origin_m": 0.008513260000457013,
+    "perpendicular_offset_m": 9.620267347257628e-09,
+    "bbox_min_in_base_m": [
+      0.267449917,
+      -0.267736395,
+      0.630394476
+    ],
+    "bbox_max_in_base_m": [
+      0.395935808,
+      -0.113879754,
+      0.758894213
+    ],
+    "actuated_by_joint": "sentry_motor_M3508_1_frame_joint",
+    "coupling_joint": "motor_M3508_1_to_wheel_fixed",
+    "fixed_origin_xyz_in_motor_frame_m": [
+      2.56367e-07,
+      -2.727e-07,
+      -0.11308673873
+    ],
+    "fixed_origin_rpy_in_motor_frame_rad": [
+      -3.14159265359,
+      0.785484586945,
+      2.360780588138
+    ],
+    "wheel_center_perpendicular_residual_m": 3.7428500257385114e-07,
+    "wheel_center_axial_offset_in_motor_frame_m": -0.11308673872964542,
+    "consolidated_into": "sentry_motor_M3508_1_frame",
+    "separate_wheel_link_removed": true,
+    "motor_visual_count": 21,
+    "total_visual_count_per_motor_group": 252,
+    "total_collision_count_per_motor_group": 252
+  },
+  {
+    "motor": "M3508_2",
+    "link": "sentry_wheel_M3508_2_link",
+    "joint": "base_to_wheel_M3508_2_joint",
+    "visual_count": 231,
+    "collision_count": 231,
+    "center_in_base_m": [
+      -0.066604478442,
+      -0.190808074457,
+      0.305355655096
+    ],
+    "axis_in_base": [
+      0.707167889222,
+      0.0,
+      0.70704566787
+    ],
+    "component_root_index": 457,
+    "axial_offset_from_component_origin_m": 0.008513260000456935,
+    "perpendicular_offset_m": 9.620267346644258e-09,
+    "bbox_min_in_base_m": [
+      -0.130847424,
+      -0.267736395,
+      0.241105787
+    ],
+    "bbox_max_in_base_m": [
+      -0.002361533,
+      -0.113879754,
+      0.369605524
+    ],
+    "actuated_by_joint": "sentry_motor_M3508_2_frame_joint",
+    "coupling_joint": "motor_M3508_2_to_wheel_fixed",
+    "fixed_origin_xyz_in_motor_frame_m": [
+      2.56366e-07,
+      -2.727e-07,
+      -0.11308673873
+    ],
+    "fixed_origin_rpy_in_motor_frame_rad": [
+      0.0,
+      -0.785484586945,
+      -0.780812065452
+    ],
+    "wheel_center_perpendicular_residual_m": 3.742847339677916e-07,
+    "wheel_center_axial_offset_in_motor_frame_m": -0.11308673872991978,
+    "consolidated_into": "sentry_motor_M3508_2_frame",
+    "separate_wheel_link_removed": true,
+    "motor_visual_count": 21,
+    "total_visual_count_per_motor_group": 252,
+    "total_collision_count_per_motor_group": 252
+  },
+  {
+    "motor": "M3508_3",
+    "link": "sentry_wheel_M3508_3_link",
+    "joint": "base_to_wheel_M3508_3_joint",
+    "visual_count": 231,
+    "collision_count": 231,
+    "center_in_base_m": [
+      -0.066609397298,
+      -0.190808074457,
+      0.694648543434
+    ],
+    "axis_in_base": [
+      0.707167889223,
+      -0.0,
+      -0.707045667869
+    ],
+    "component_root_index": 818,
+    "axial_offset_from_component_origin_m": 0.008513260000456983,
+    "perpendicular_offset_m": 9.620267477281017e-09,
+    "bbox_min_in_base_m": [
+      -0.130852343,
+      -0.267736395,
+      0.630398675
+    ],
+    "bbox_max_in_base_m": [
+      -0.002366452,
+      -0.113879754,
+      0.758898412
+    ],
+    "actuated_by_joint": "sentry_motor_M3508_3_frame_joint",
+    "coupling_joint": "motor_M3508_3_to_wheel_fixed",
+    "fixed_origin_xyz_in_motor_frame_m": [
+      2.70034e-07,
+      -2.86243e-07,
+      -0.11308673873
+    ],
+    "fixed_origin_rpy_in_motor_frame_rad": [
+      -3.14159265359,
+      -0.785484586946,
+      2.360780588138
+    ],
+    "wheel_center_perpendicular_residual_m": 3.935138129152368e-07,
+    "wheel_center_axial_offset_in_motor_frame_m": -0.11308673872956343,
+    "consolidated_into": "sentry_motor_M3508_3_frame",
+    "separate_wheel_link_removed": true,
+    "motor_visual_count": 21,
+    "total_visual_count_per_motor_group": 252,
+    "total_collision_count_per_motor_group": 252
+  },
+  {
+    "motor": "M3508_4",
+    "link": "sentry_wheel_M3508_4_link",
+    "joint": "base_to_wheel_M3508_4_joint",
+    "visual_count": 231,
+    "collision_count": 231,
+    "center_in_base_m": [
+      0.331697781137,
+      -0.190808074457,
+      0.305351456566
+    ],
+    "axis_in_base": [
+      -0.707167889223,
+      -0.0,
+      0.707045667869
+    ],
+    "component_root_index": 1208,
+    "axial_offset_from_component_origin_m": 0.008513260000456936,
+    "perpendicular_offset_m": 9.620267448454836e-09,
+    "bbox_min_in_base_m": [
+      0.267454836,
+      -0.267736395,
+      0.241101588
+    ],
+    "bbox_max_in_base_m": [
+      0.395940727,
+      -0.113879754,
+      0.369601325
+    ],
+    "actuated_by_joint": "sentry_motor_M3508_4_frame_joint",
+    "coupling_joint": "motor_M3508_4_to_wheel_fixed",
+    "fixed_origin_xyz_in_motor_frame_m": [
+      2.70034e-07,
+      -2.86243e-07,
+      -0.11308673873
+    ],
+    "fixed_origin_rpy_in_motor_frame_rad": [
+      -0.0,
+      0.785484586946,
+      -0.780812065452
+    ],
+    "wheel_center_perpendicular_residual_m": 3.935142451340658e-07,
+    "wheel_center_axial_offset_in_motor_frame_m": -0.1130867387300019,
+    "consolidated_into": "sentry_motor_M3508_4_frame",
+    "separate_wheel_link_removed": true,
+    "motor_visual_count": 21,
+    "total_visual_count_per_motor_group": 252,
+    "total_collision_count_per_motor_group": 252
+  }
+]

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.9">
+  <model name="rmul_2027">
+    <static>true</static>
+    <link name="arena">
+      <collision name="official_step_collision">
+        <geometry>
+          <mesh>
+            <uri>model://rmul_2027/meshes/step_textured.dae</uri>
+          </mesh>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>.8</mu>
+              <mu2>.8</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="official_step_visual">
+        <geometry>
+          <mesh>
+            <uri>model://rmul_2027/meshes/step_textured.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+    <!-- Simulation-only 1 cm bevel around center_control (x 4.5..7.5, y 2.5..5.5).
+         The real field has a hard 1 cm step; the planar sim chassis catches it.
+         These invisible 2.9 degree ramps let the wheels roll onto the mat while
+         preserving the 1 cm top surface and all other field collisions. -->
+    <link name="center_control_bevel">
+      <collision name="south_ramp">
+        <pose>6.0 2.4001 0.0030 0.049958 0 0</pose>
+        <geometry><box><size>3.4 0.20025 0.004</size></box></geometry>
+      </collision>
+      <collision name="north_ramp">
+        <pose>6.0 5.5999 0.0030 -0.049958 0 0</pose>
+        <geometry><box><size>3.4 0.20025 0.004</size></box></geometry>
+      </collision>
+      <collision name="west_ramp">
+        <pose>4.4001 4.0 0.0030 0 -0.049958 0</pose>
+        <geometry><box><size>0.20025 3.4 0.004</size></box></geometry>
+      </collision>
+      <collision name="east_ramp">
+        <pose>7.5999 4.0 0.0030 0 0.049958 0</pose>
+        <geometry><box><size>0.20025 3.4 0.004</size></box></geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>

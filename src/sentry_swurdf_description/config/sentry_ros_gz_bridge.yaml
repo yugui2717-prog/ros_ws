@@ -1,0 +1,96 @@
+# Gazebo Fortress <-> ROS 2 Humble bridge for the single sentry model.
+- ros_topic_name: "/livox/lidar"
+  gz_topic_name: "/sentry/lidar/points"
+  ros_type_name: "sensor_msgs/msg/PointCloud2"
+  gz_type_name: "ignition.msgs.PointCloudPacked"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/livox/imu"
+  gz_topic_name: "/sentry/imu"
+  ros_type_name: "sensor_msgs/msg/Imu"
+  gz_type_name: "ignition.msgs.IMU"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/odom"
+  gz_topic_name: "/model/sentry/odometry"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_type_name: "ignition.msgs.Odometry"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/joint_states"
+  gz_topic_name: "/sentry/joint_state"
+  ros_type_name: "sensor_msgs/msg/JointState"
+  gz_type_name: "ignition.msgs.Model"
+  direction: GZ_TO_ROS
+
+- ros_topic_name: "/cmd_vel"
+  gz_topic_name: "/model/sentry/cmd_vel"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  gz_type_name: "ignition.msgs.Twist"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/base_to_feed_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/base_to_feed_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/base_to_gimbal_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/base_to_gimbal_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/gz/pitch/rocker/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_gimbal_to_pitch_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/gz/pitch/coupler/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_crank_to_coupler_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/gz/pitch/crank/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_gimbal_to_crank_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/sentry_motor_M4310_1_frame_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_M4310_1_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/sentry_motor_GM6020_1_frame_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_GM6020_1_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/gz/pitch/motor/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_GM6020_2_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/sentry_motor_M350800_1_frame_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_M350800_1_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/sentry_motor_M350800_2_frame_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_M350800_2_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ
+
+- ros_topic_name: "/sentry/joint/sentry_motor_M2006_1_frame_joint/cmd_pos"
+  gz_topic_name: "/sentry/joint/sentry_motor_M2006_1_frame_joint/cmd_pos"
+  ros_type_name: "std_msgs/msg/Float64"
+  gz_type_name: "ignition.msgs.Double"
+  direction: ROS_TO_GZ

@@ -1,0 +1,191 @@
+{
+  "urdf": "D:\\图\\哨兵11.28改_swURDF_urdf\\哨兵11_28改_swURDF.urdf",
+  "bytes": 1637943,
+  "links": 14,
+  "joints": 13,
+  "visuals": 0,
+  "collisions": 0,
+  "component_counts": {
+    "sentry_base_link": 1391,
+    "sentry_feed_link": 214,
+    "sentry_gimbal_link": 268,
+    "sentry_sensors_link": 13,
+    "sentry_motor_M3508_1_frame": 0,
+    "sentry_motor_M3508_2_frame": 0,
+    "sentry_motor_M3508_3_frame": 0,
+    "sentry_motor_M3508_4_frame": 0,
+    "sentry_motor_M4310_1_frame": 0,
+    "sentry_motor_GM6020_1_frame": 0,
+    "sentry_motor_GM6020_2_frame": 0,
+    "sentry_motor_M350800_1_frame": 0,
+    "sentry_motor_M350800_2_frame": 0,
+    "sentry_motor_M2006_1_frame": 0
+  },
+  "expected_components": 1887,
+  "exported_components": 1886,
+  "missing_components": [
+    "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/0033_9.STEP-2"
+  ],
+  "extra_components": [],
+  "duplicate_components": [],
+  "mesh_reference_count": 1886,
+  "unique_mesh_files": 414,
+  "missing_mesh_files": [],
+  "invalid_stl": [],
+  "referenced_stl_triangle_sum_with_reuse": 2131333,
+  "motor_fk_max_position_error_m": 1.1102230246251565e-16,
+  "motor_fk_max_rotation_error": 1.407728100755179e-14,
+  "motor_errors": [
+    {
+      "name": "M3508_1",
+      "position_error_m": 2.7755575615628914e-17,
+      "rotation_error": 5.551115123125783e-16,
+      "plugin_world_ros_xyz": [
+        -0.6146865916756417,
+        -0.2517218164238906,
+        -0.19080806119181817
+      ],
+      "expected_ros_xyz": [
+        -0.6146865916756417,
+        -0.2517218164238906,
+        -0.1908080611918182
+      ]
+    },
+    {
+      "name": "M3508_2",
+      "position_error_m": 5.551115123125783e-17,
+      "rotation_error": 4.440892098500626e-16,
+      "plugin_world_ros_xyz": [
+        -0.3853134083243622,
+        -0.013366567414493491,
+        -0.1908080611918182
+      ],
+      "expected_ros_xyz": [
+        -0.3853134083243623,
+        -0.013366567414493477,
+        -0.1908080611918182
+      ]
+    },
+    {
+      "name": "M3508_3",
+      "position_error_m": 1.1102230246251565e-16,
+      "rotation_error": 3.885780586188048e-16,
+      "plugin_world_ros_xyz": [
+        -0.6146913328440067,
+        -0.01336219110257314,
+        -0.1908080611918182
+      ],
+      "expected_ros_xyz": [
+        -0.6146913328440068,
+        -0.01336219110257322,
+        -0.19080806119181817
+      ]
+    },
+    {
+      "name": "M3508_4",
+      "position_error_m": 0.0,
+      "rotation_error": 2.220446049250313e-16,
+      "plugin_world_ros_xyz": [
+        -0.3853086671559972,
+        -0.25172619273581076,
+        -0.19080806119182817
+      ],
+      "expected_ros_xyz": [
+        -0.3853086671559972,
+        -0.25172619273581076,
+        -0.19080806119182817
+      ]
+    },
+    {
+      "name": "M4310_1",
+      "position_error_m": 2.7755575615628914e-17,
+      "rotation_error": 5.82581616812634e-17,
+      "plugin_world_ros_xyz": [
+        -0.5000000000000171,
+        -0.3075441919192122,
+        -0.12780804559068504
+      ],
+      "expected_ros_xyz": [
+        -0.5000000000000171,
+        -0.3075441919192122,
+        -0.127808045590685
+      ]
+    },
+    {
+      "name": "GM6020_1",
+      "position_error_m": 1.3877787807814457e-17,
+      "rotation_error": 2.220446049250313e-15,
+      "plugin_world_ros_xyz": [
+        -0.500000000000002,
+        -0.132544191919193,
+        0.04809181079868502
+      ],
+      "expected_ros_xyz": [
+        -0.500000000000002,
+        -0.132544191919193,
+        0.048091810798685034
+      ]
+    },
+    {
+      "name": "GM6020_2",
+      "position_error_m": 5.551115123125783e-17,
+      "rotation_error": 1.2246467991473532e-16,
+      "plugin_world_ros_xyz": [
+        -0.42855541779377604,
+        -0.141244048308596,
+        0.10207320846403503
+      ],
+      "expected_ros_xyz": [
+        -0.428555417793776,
+        -0.141244048308596,
+        0.10207320846403503
+      ]
+    },
+    {
+      "name": "M350800_1",
+      "position_error_m": 2.7755575615628914e-17,
+      "rotation_error": 4.163336342344337e-16,
+      "plugin_world_ros_xyz": [
+        -0.5650000886174178,
+        -0.09604438160474613,
+        0.16719226917949503
+      ],
+      "expected_ros_xyz": [
+        -0.5650000886174178,
+        -0.09604438160474613,
+        0.167192269179495
+      ]
+    },
+    {
+      "name": "M350800_2",
+      "position_error_m": 2.7755575615628914e-17,
+      "rotation_error": 3.3306690738754696e-16,
+      "plugin_world_ros_xyz": [
+        -0.5650000886240603,
+        -0.16904438160165133,
+        0.16719226917949503
+      ],
+      "expected_ros_xyz": [
+        -0.5650000886240603,
+        -0.1690443816016513,
+        0.167192269179495
+      ]
+    },
+    {
+      "name": "M2006_1",
+      "position_error_m": 1.3877787807814457e-17,
+      "rotation_error": 1.407728100755179e-14,
+      "plugin_world_ros_xyz": [
+        -0.582999936726973,
+        -0.16404435486815602,
+        -0.105913255002275
+      ],
+      "expected_ros_xyz": [
+        -0.582999936726973,
+        -0.16404435486815602,
+        -0.10591325500227501
+      ]
+    }
+  ],
+  "coordinate_note": "Raw plugin URDF uses SolidWorks-axis numeric origins. Verification applies world->base R=A; no motor origin was edited."
+}

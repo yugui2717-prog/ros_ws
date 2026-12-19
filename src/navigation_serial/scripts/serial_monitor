@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Observe commands successfully written by the bridge and the latest MCU feedback."""
+
+import argparse
+import binascii
+import struct
+import time
+
+from geometry_msgs.msg import Twist
+from navigation_serial.msg import ChassisStatus
+import rclpy
+from rclpy.qos import qos_profile_sensor_data
+from rclpy.utilities import remove_ros_args
+from std_msgs.msg import UInt8MultiArray
+
+
+def decode(frame):
+    if (len(frame) != 30 or frame[:4] != b'\xa5\x5a\x01\x01' or frame[5] != 22 or
+            binascii.crc_hqx(frame[2:-2], 0xffff) != int.from_bytes(frame[-2:], 'little')):
+        raise ValueError('invalid TX frame length, header or CRC')
+    return struct.unpack('<IfffBBI', frame[6:-2])
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--hex', action='store_true', help='Print raw bytes too')
+    parser.add_argument('--once', action='store_true', help='Print one complete sample')
+    args = parser.parse_args(remove_ros_args()[1:])
+    rclpy.init()
+    node = rclpy.create_node('navigation_serial_monitor')
+    data = {}
+
+    def receive(key, msg):
+        data[key] = (time.monotonic(), msg)
+
+    for topic, cls, key in [('navigation_serial/tx_frame', UInt8MultiArray, 'tx'),
+                            ('navigation_serial/status', ChassisStatus, 'rx'),
+                            ('cmd_vel', Twist, 'cmd')]:
+        node.create_subscription(cls, topic, lambda m, k=key: receive(k, m), qos_profile_sensor_data)
+
+    def current(key):
+        stamp, value = data.get(key, (0, None))
+        return value if time.monotonic() - stamp < 0.4 else None
+
+    start = time.monotonic()
+    last = start
+    previous = None
+    last_tx = None
+    print('速度顺序 vx vy wz，单位 m/s m/s rad/s。TX 表示主机写入成功。', flush=True)
+    try:
+        while rclpy.ok():
+            rclpy.spin_once(node, timeout_sec=0.1)
+            tx, rx, cmd = (current(k) for k in ('tx', 'rx', 'cmd'))
+            now = time.monotonic()
+            if args.once and now - start > 6:
+                raise SystemExit('未收到完整的 TX 和下位机反馈，请检查串口节点版本及 ROS 域。')
+            if tx is None:
+                if now - last > 2:
+                    print('等待 navigation_serial/tx_frame …', flush=True)
+                    last = now
+                continue
+            # A new request or status must not be paired with a previous TX
+            # and printed as though the bridge had written it again.
+            if tx is last_tx:
+                continue
+            last_tx = tx
+            frame = bytes(tx.data)
+            try:
+                stamp, vx, vy, wz, mode, flags, seq = decode(frame)
+            except ValueError as exc:
+                print(exc, flush=True)
+                continue
+            if args.once and (rx is None or (cmd is None and now - start < 1.0)):
+                continue
+            requested = (any(abs(v) > 1e-5 for v in (cmd.linear.x, cmd.linear.y, cmd.angular.z))
+                         if cmd else None)
+            key = (mode, flags, requested, rx.status if rx else None, rx.error_code if rx else None)
+            if key == previous and now - last < (0.25 if mode == 1 else 1.0):
+                continue
+            last, previous = now, key
+            name = {0: 'IDLE', 1: 'VELOCITY', 2: 'ESTOP'}.get(mode, f'UNKNOWN({mode})')
+            request = (f'{cmd.linear.x:+.3f} {cmd.linear.y:+.3f} {cmd.angular.z:+.3f}'
+                       if cmd else '暂无')
+            feedback = (f'{rx.vx:+.3f} {rx.vy:+.3f} {rx.wz:+.3f} status={rx.status} '
+                        f'error={rx.error_code}' if rx else '暂无')
+            print(f'{time.strftime("%H:%M:%S")} 请求 {request} | TX #{seq} {name} '
+                  f'{vx:+.3f} {vy:+.3f} {wz:+.3f} flags=0x{flags:02x} | RX {feedback}', flush=True)
+            if args.hex:
+                print(f'  {stamp} ms  {frame.hex(" ")}', flush=True)
+            if args.once:
+                break
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.try_shutdown()
+
+
+if __name__ == '__main__':
+    main()

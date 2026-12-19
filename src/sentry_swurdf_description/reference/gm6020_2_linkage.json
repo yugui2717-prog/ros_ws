@@ -1,0 +1,123 @@
+{
+  "input_joint": "sentry_motor_GM6020_2_frame_joint",
+  "pitch_joint": "sentry_gimbal_to_pitch_joint",
+  "crank_link": "sentry_pitch_crank_link",
+  "crank_joint": "sentry_gimbal_to_crank_joint",
+  "coupler_link": "sentry_pitch_coupler_link",
+  "coupler_joint": "sentry_crank_to_coupler_joint",
+  "coordinates": "x-y plane of sentry_gimbal_link; all axes +Z",
+  "O_motor_in_gimbal_m": [
+    -0.06669831028749995,
+    0.07247629289352,
+    -0.014111301787969988
+  ],
+  "A_initial_in_gimbal_m": [
+    -0.027324414359719995,
+    0.06542673124269,
+    0.03488855460144
+  ],
+  "O_pitch_in_gimbal_m": [
+    0.00474627191873002,
+    0.14949503883877,
+    -0.00541144539857
+  ],
+  "B_initial_in_gimbal_m": [
+    -0.03728482920874998,
+    0.1448042432529,
+    0.03488855460144
+  ],
+  "crank_length_m": 0.04,
+  "coupler_length_m": 0.07999999548059746,
+  "rocker_length_m": 0.042292044467214726,
+  "fixed_centre_distance_m": 0.10505339382238787,
+  "theta_relation": "theta_crank_about_gimbal_+Z = -q_GM6020_2",
+  "approximate_mimic": {
+    "sentry_gimbal_to_pitch_joint": 0.9030870058213124,
+    "sentry_gimbal_to_crank_joint": -1.0,
+    "sentry_crank_to_coupler_joint": 0.8578217192356518
+  },
+  "moved_to_crank": [
+    230,
+    231,
+    232,
+    238,
+    239,
+    242,
+    245,
+    249,
+    250,
+    252,
+    253,
+    262
+  ],
+  "moved_to_coupler": [
+    251
+  ],
+  "moved": [
+    {
+      "source_visual_index": 230,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/GM602000_17.STEP-1"
+    },
+    {
+      "source_visual_index": 231,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/011_22.STEP-1"
+    },
+    {
+      "source_visual_index": 232,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/61030001_14.STEP-1"
+    },
+    {
+      "source_visual_index": 238,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/6121POM0002_8.STEP-2"
+    },
+    {
+      "source_visual_index": 239,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/612450001_5.STEP-1"
+    },
+    {
+      "source_visual_index": 242,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/612120001_4.STEP-1"
+    },
+    {
+      "source_visual_index": 245,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/61030001_14.STEP-3"
+    },
+    {
+      "source_visual_index": 249,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/6121POM0002_8.STEP-1"
+    },
+    {
+      "source_visual_index": 250,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/61030001_14.STEP-4"
+    },
+    {
+      "source_visual_index": 251,
+      "target_link": "sentry_pitch_coupler_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/011_16.STEP-1"
+    },
+    {
+      "source_visual_index": 252,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/61030001_14.STEP-5"
+    },
+    {
+      "source_visual_index": 253,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/62050001_3.STEP-1"
+    },
+    {
+      "source_visual_index": 262,
+      "target_link": "sentry_pitch_crank_link",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/008_ASM_512_ASM.STEP-1/M50002_3.STEP-2"
+    }
+  ]
+}

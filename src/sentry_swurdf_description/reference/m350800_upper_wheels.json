@@ -1,0 +1,38 @@
+[
+  {
+    "motor": "M350800_1",
+    "joint": "sentry_motor_M350800_1_frame_joint",
+    "link": "sentry_motor_M350800_1_frame",
+    "already_consolidated": false,
+    "visual_count": 2,
+    "collision_count": 2,
+    "parts": [
+      {
+        "mesh": "n_0110_3_step_默认_03e3e72474293320.stl",
+        "source_gimbal_visual_index": 168
+      },
+      {
+        "mesh": "n_50a00_4_step_默认_aae77b4812b5076d.stl",
+        "source_gimbal_visual_index": 169
+      }
+    ]
+  },
+  {
+    "motor": "M350800_2",
+    "joint": "sentry_motor_M350800_2_frame_joint",
+    "link": "sentry_motor_M350800_2_frame",
+    "already_consolidated": false,
+    "visual_count": 2,
+    "collision_count": 2,
+    "parts": [
+      {
+        "mesh": "n_0110_3_step_默认_03e3e72474293320.stl",
+        "source_gimbal_visual_index": 166
+      },
+      {
+        "mesh": "n_50a00_4_step_默认_aae77b4812b5076d.stl",
+        "source_gimbal_visual_index": 167
+      }
+    ]
+  }
+]

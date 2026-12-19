@@ -1,0 +1,86 @@
+{
+  "input_joint": "sentry_motor_M4310_1_frame_joint",
+  "feed_joint": "base_to_feed_joint",
+  "ratio": "1:1",
+  "mimic_multiplier": 1,
+  "mimic_offset": 0,
+  "reason_for_sign": "Both output axes are base +Y; open belt gives same direction.",
+  "driving_source_indices": [
+    620,
+    622,
+    623,
+    624,
+    625
+  ],
+  "driven_source_indices": [
+    619,
+    626,
+    627,
+    629
+  ],
+  "belt_source_index_kept_in_base": [
+    628
+  ],
+  "fixed_motor_body_source_index_kept_in_base": [
+    621
+  ],
+  "moved_visual_count": 9,
+  "moved_collision_count": 9,
+  "base_remaining_visual_count": 374,
+  "records": [
+    {
+      "source_base_visual_index": 620,
+      "target_link": "sentry_motor_M4310_1_frame",
+      "mesh": "n_0016_8_STEP_默认_59ec653cbbbe6111.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/0016_8.STEP-1"
+    },
+    {
+      "source_base_visual_index": 622,
+      "target_link": "sentry_motor_M4310_1_frame",
+      "mesh": "n_4310_X2_7535673A8F6C5B50_X0__3_STEP_默认_4d811cefc0eee310.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/4310V1_200_ASM_1_ASM.STEP-1/4310V1_2_X2_7535673A_X0__ASM_1_ASM.STEP-1/4310_X2_7535673A8F6C5B50_X0__3.STEP-1"
+    },
+    {
+      "source_base_visual_index": 623,
+      "target_link": "sentry_motor_M4310_1_frame",
+      "mesh": "n_001_8_STEP_默认_9a07ba11eb915b02.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/001_8.STEP-1"
+    },
+    {
+      "source_base_visual_index": 624,
+      "target_link": "sentry_motor_M4310_1_frame",
+      "mesh": "n_0016_8_STEP_默认_59ec653cbbbe6111.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/0016_8.STEP-2"
+    },
+    {
+      "source_base_visual_index": 625,
+      "target_link": "sentry_motor_M4310_1_frame",
+      "mesh": "n_4310000_33_STEP_默认_b7b37f65be9b87d2.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/4310000_33.STEP-1"
+    },
+    {
+      "source_base_visual_index": 619,
+      "target_link": "sentry_feed_link",
+      "mesh": "n_0019_21_STEP_默认_1080c915cf720ce7.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/0019_21.STEP-1"
+    },
+    {
+      "source_base_visual_index": 626,
+      "target_link": "sentry_feed_link",
+      "mesh": "n_001_18_STEP_默认_f1cbff5271c38a37.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/001_18.STEP-1"
+    },
+    {
+      "source_base_visual_index": 627,
+      "target_link": "sentry_feed_link",
+      "mesh": "n_0020_21_STEP_默认_d28f7c599164e259.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/0020_21.STEP-1"
+    },
+    {
+      "source_base_visual_index": 629,
+      "target_link": "sentry_feed_link",
+      "mesh": "n_0022_6_STEP_默认_0a43b68e60c44250.stl",
+      "cad_path": "sentry-re.STEP-1/YANG00_ASM_55_ASM.STEP-1/_X2_54E85175_X0_YANG_ASM_19_ASM.STEP-1/00_ASM_449_ASM.STEP-1/YAW0001_ASM_107_ASM.STEP-1/0022_6.STEP-1"
+    }
+  ]
+}

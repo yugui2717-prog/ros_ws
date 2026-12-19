@@ -1,0 +1,21 @@
+# ROS 2 / colcon
+/build/
+/install/
+/log/
+/backup/retired_mid360/build/
+/backup/retired_mid360/install/
+/backup/retired_mid360/log/
+
+# Local development files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.vscode/
+.idea/
+*~
+.env
+.env.*
+!.env.example
+*.pem
+*.key
